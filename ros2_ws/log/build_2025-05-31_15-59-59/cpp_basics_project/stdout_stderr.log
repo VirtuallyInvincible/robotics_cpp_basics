@@ -1,0 +1,15 @@
+[ 33%] Built target robot_interface
+[ 66%] Built target robot_control_classed
+[35m[1mConsolidate compiler generated dependencies of target robot_control_noclass[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:280:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kdouble[m[K'
+  280 |     foreach ([01;31m[Kdouble[m[K scan_range in scan_ranges) {
+      |              [01;31m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:280:5:[m[K [01;31m[Kerror: [m[K'[01m[Kforeach[m[K' was not declared in this scope; did you mean '[01m[Kfread[m[K'?
+  280 |     [01;31m[Kforeach[m[K (double scan_range in scan_ranges) {
+      |     [01;31m[K^~~~~~~[m[K
+      |     [32m[Kfread[m[K
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

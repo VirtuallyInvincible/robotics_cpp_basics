@@ -1,0 +1,129 @@
+[0.063s] Invoking command in '/home/user/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3_ros2/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_gazebo
+[3.162s] -- The C compiler identification is GNU 11.4.0
+[3.444s] -- The CXX compiler identification is GNU 11.4.0
+[3.649s] -- Detecting C compiler ABI info
+[4.133s] -- Detecting C compiler ABI info - done
+[4.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.146s] -- Detecting C compile features
+[4.226s] -- Detecting C compile features - done
+[4.232s] -- Detecting CXX compiler ABI info
+[4.659s] -- Detecting CXX compiler ABI info - done
+[4.730s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.730s] -- Detecting CXX compile features
+[4.731s] -- Detecting CXX compile features - done
+[4.759s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[6.627s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[8.180s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[8.181s]   The package name passed to `find_package_handle_standard_args` (PkgConfig)
+[8.182s]   does not match the name of the calling package (gazebo).  This can lead to
+[8.182s]   problems in calling code that expects `find_package` result variables
+[8.182s]   (e.g., `_FOUND`) to follow a certain pattern.
+[8.182s] Call Stack (most recent call first):
+[8.182s]   /usr/share/cmake-3.22/Modules/FindPkgConfig.cmake:99 (find_package_handle_standard_args)
+[8.182s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:72 (include)
+[8.182s]   CMakeLists.txt:23 (find_package)
+[8.183s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[8.183s] [0m
+[8.183s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[8.185s] -- Checking for module 'bullet>=2.82'
+[8.910s] --   Found bullet, version 3.05
+[10.049s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[10.391s] -- Found assimp: /usr/include (found version "5.2.0") 
+[11.335s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[12.128s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[12.933s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[13.126s] -- Looking for ignition-math6 -- found version 6.15.1
+[13.432s] -- Searching for dependencies of ignition-math6
+[13.628s] -- Looking for OGRE...
+[13.629s] -- OGRE_PREFIX_WATCH changed.
+[13.647s] -- Checking for module 'OGRE'
+[13.926s] --   Found OGRE, version 1.9.0
+[14.828s] -- Found Ogre Ghadamon (1.9.0)
+[15.026s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[15.045s] -- Looking for OGRE_Paging...
+[15.151s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[15.152s] -- Looking for OGRE_Terrain...
+[15.249s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[15.249s] -- Looking for OGRE_Property...
+[15.335s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[15.336s] -- Looking for OGRE_RTShaderSystem...
+[15.427s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[15.427s] -- Looking for OGRE_Volume...
+[15.451s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[15.451s] -- Looking for OGRE_Overlay...
+[15.631s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[17.326s] -- Looking for ignition-math6 -- found version 6.15.1
+[17.341s] -- Looking for ignition-transport8 -- found version 8.2.1
+[17.341s] -- Searching for dependencies of ignition-transport8
+[17.633s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[17.851s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[17.943s] -- Checking for module 'libzmq >= 4'
+[18.729s] --   Found libzmq , version 4.3.4
+[19.735s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[19.840s] -- Checking for module 'uuid'
+[20.243s] --   Found uuid, version 2.37.2
+[21.231s] -- Found UUID: TRUE  
+[21.348s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[21.349s] -- Searching for dependencies of ignition-msgs5
+[21.733s] -- Looking for ignition-math6 -- found version 6.15.1
+[21.830s] -- Checking for module 'tinyxml2'
+[22.131s] --   Found tinyxml2, version 9.0.0
+[23.128s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[23.232s] -- Looking for ignition-common3 -- found version 3.14.0
+[23.232s] -- Searching for dependencies of ignition-common3
+[23.234s] -- Looking for dlfcn.h - found
+[23.237s] -- Looking for libdl - found
+[23.241s] -- Found DL: TRUE  
+[23.537s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[23.540s] -- Searching for <ignition-common3> component [graphics]
+[23.728s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[23.729s] -- Searching for dependencies of ignition-common3-graphics
+[23.729s] -- Looking for ignition-math6 -- found version 6.15.1
+[23.845s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[23.846s] -- Searching for dependencies of ignition-fuel_tools4
+[25.826s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[26.046s] -- Checking for module 'jsoncpp'
+[26.348s] --   Found jsoncpp, version 1.9.5
+[27.342s] -- Found JSONCPP: TRUE  
+[27.536s] -- Checking for module 'libzip'
+[27.926s] --   Found libzip, version 1.7.3
+[28.731s] -- Found ZIP: TRUE  
+[28.732s] -- Looking for ignition-common3 -- found version 3.14.0
+[28.733s] -- Looking for ignition-math6 -- found version 6.15.1
+[28.734s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[29.129s] -- Found gazebo_ros_pkgs: 3.7.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[29.144s] -- Found geometry_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/geometry_msgs/share/geometry_msgs/cmake)
+[29.842s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[29.947s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[30.136s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[30.338s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[30.626s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[31.640s] -- Found nav_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/nav_msgs/share/nav_msgs/cmake)
+[32.339s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[33.343s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[33.535s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[37.036s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[37.536s] -- Found FastRTPS: /opt/ros/humble/include  
+[38.626s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[39.127s] -- Found Threads: TRUE  
+[40.751s] -- Found sensor_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/sensor_msgs/share/sensor_msgs/cmake)
+[41.636s] -- Found tf2: 0.25.6 (/opt/ros/humble/share/tf2/cmake)
+[42.842s] -- Configuring done
+[46.928s] -- Generating done
+[46.933s] -- Build files have been written to: /home/user/build/turtlebot3_gazebo
+[47.126s] Invoked command in '/home/user/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3_ros2/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_gazebo
+[47.127s] Invoking command in '/home/user/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_gazebo -- -j8 -l8
+[48.041s] [ 12%] [32mBuilding CXX object CMakeFiles/obstacle1.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacle1.cc.o[0m
+[48.147s] [ 25%] [32mBuilding CXX object CMakeFiles/turtlebot3_drive.dir/src/turtlebot3_drive.cpp.o[0m
+[48.148s] [ 37%] [32mBuilding CXX object CMakeFiles/obstacle2.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacle2.cc.o[0m
+[48.149s] [ 50%] [32mBuilding CXX object CMakeFiles/obstacles.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacles.cc.o[0m
+[58.005s] gmake[2]: *** [CMakeFiles/obstacles.dir/build.make:76: CMakeFiles/obstacles.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacles.cc.o] Interrupt
+[58.005s] gmake[2]: *** [CMakeFiles/obstacle1.dir/build.make:76: CMakeFiles/obstacle1.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacle1.cc.o] Interrupt
+[58.005s] gmake[2]: *** [CMakeFiles/obstacle2.dir/build.make:76: CMakeFiles/obstacle2.dir/models/turtlebot3_dqn_world/obstacle_plugin/obstacle2.cc.o] Interrupt
+[58.005s] gmake[2]: *** [CMakeFiles/turtlebot3_drive.dir/build.make:76: CMakeFiles/turtlebot3_drive.dir/src/turtlebot3_drive.cpp.o] Interrupt
+[58.006s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/obstacle1.dir/all] Interrupt
+[58.006s] gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/obstacles.dir/all] Interrupt
+[58.006s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/turtlebot3_drive.dir/all] Interrupt
+[58.006s] gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/obstacle2.dir/all] Interrupt
+[58.006s] gmake: *** [Makefile:146: all] Interrupt
+[58.009s] Invoked command in '/home/user/build/turtlebot3_gazebo' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_gazebo -- -j8 -l8

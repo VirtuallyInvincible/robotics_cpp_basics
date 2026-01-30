@@ -1,0 +1,11 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kbool RobotControl::_front_left_blocked_but_front_right_free(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:553:3:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K;[m[K' before '[01m[K}[m[K' token
+  553 |   [01;31m[K}[m[K
+      |   [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kbool RobotControl::_front_right_blocked_but_front_left_free(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:558:3:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K;[m[K' before '[01m[K}[m[K' token
+  558 |   [01;31m[K}[m[K
+      |   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,14 @@
+[0.022s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.142s] [ 33%] Built target robot_interface
+[0.175s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.227s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[4.125s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:24:19:[m[K [01;31m[Kerror: [m[K'[01m[KRobotControl[m[K' has not been declared
+[4.126s]    24 | std::atomic<bool> [01;31m[KRobotControl[m[K::hasUserInput{false};
+[4.126s]       |                   [01;31m[K^~~~~~~~~~~~[m[K
+[4.126s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:25:13:[m[K [01;31m[Kerror: [m[K'[01m[KRobotControl[m[K' has not been declared
+[4.126s]    25 | std::string [01;31m[KRobotControl[m[K::userInput;
+[4.126s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[4.953s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.953s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.953s] gmake: *** [Makefile:146: all] Error 2
+[4.956s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

@@ -1,0 +1,35 @@
+[0.050s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.150s] [ 33%] Built target robot_interface
+[0.170s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.200s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[3.667s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[3.667s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:309:30:[m[K [01;31m[Kerror: [m[K'[01m[Kendl[m[K' was not declared in this scope; did you mean '[01m[Kstd::endl[m[K'?
+[3.667s]   309 |       std::cout << "none" << [01;31m[Kendl[m[K;
+[3.667s]       |                              [01;31m[K^~~~[m[K
+[3.667s]       |                              [32m[Kstd::endl[m[K
+[3.668s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.668s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.668s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.668s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.668s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.668s] [01m[K/usr/include/c++/11/ostream:684:5:[m[K [01;36m[Knote: [m[K'[01m[Kstd::endl[m[K' declared here
+[3.668s]   684 |     [01;36m[Kendl[m[K(basic_ostream<_CharT, _Traits>& __os)
+[3.668s]       |     [01;36m[K^~~~[m[K
+[3.668s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:311:12:[m[K [01;31m[Kerror: [m[K'[01m[KVector[m[K' is not a member of '[01m[Kstd[m[K'; did you mean '[01m[Kvector[m[K'?
+[3.668s]   311 |       std::[01;31m[KVector[m[K<int> ranges_in_cm = std::Vector<int>();
+[3.668s]       |            [01;31m[K^~~~~~[m[K
+[3.668s]       |            [32m[Kvector[m[K
+[3.668s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:311:19:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kint[m[K'
+[3.668s]   311 |       std::Vector<[01;31m[Kint[m[K> ranges_in_cm = std::Vector<int>();
+[3.668s]       |                   [01;31m[K^~~[m[K
+[3.675s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:314:11:[m[K [01;31m[Kerror: [m[K'[01m[Kranges_in_cm[m[K' was not declared in this scope
+[3.675s]   314 |           [01;31m[Kranges_in_cm[m[K.add(front_laser_scans[j] * 100);
+[3.675s]       |           [01;31m[K^~~~~~~~~~~~[m[K
+[3.686s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:318:30:[m[K [01;31m[Kerror: [m[K'[01m[Kranges_in_cm[m[K' was not declared in this scope; did you mean '[01m[Krange_in_cm[m[K'?
+[3.686s]   318 |       for (int range_in_cm : [01;31m[Kranges_in_cm[m[K) {
+[3.686s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.686s]       |                              [32m[Krange_in_cm[m[K
+[4.363s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.365s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.365s] gmake: *** [Makefile:146: all] Error 2
+[4.368s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

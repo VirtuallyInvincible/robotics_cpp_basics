@@ -1,0 +1,14 @@
+[0.097s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.497s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.606s] [ 33%] Built target robot_interface
+[0.617s] [ 66%] Built target robot_control_noclass
+[0.701s] [ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[13.214s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::inputThread()[m[K':
+[13.215s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:38:54:[m[K [01;31m[Kerror: [m[Kfound '[01m[K:[m[K' in nested-name-specifier, expected '[01m[K::[m[K'
+[13.215s]    38 | erInput << std [01;31m[K:[m[K endl;
+[13.215s]       |                [01;31m[K^[m[K
+[13.215s]       |                [32m[K::[m[K
+[15.992s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[15.992s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[15.994s] gmake: *** [Makefile:146: all] Error 2
+[16.011s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

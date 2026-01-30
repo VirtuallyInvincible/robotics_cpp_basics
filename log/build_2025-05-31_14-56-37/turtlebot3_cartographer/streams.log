@@ -1,0 +1,46 @@
+[0.064s] Invoking command in '/home/user/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3/turtlebot3_cartographer -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_cartographer
+[3.139s] -- The C compiler identification is GNU 11.4.0
+[3.442s] -- The CXX compiler identification is GNU 11.4.0
+[3.658s] -- Detecting C compiler ABI info
+[4.137s] -- Detecting C compiler ABI info - done
+[4.151s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.152s] -- Detecting C compile features
+[4.236s] -- Detecting C compile features - done
+[4.241s] -- Detecting CXX compiler ABI info
+[4.839s] -- Detecting CXX compiler ABI info - done
+[4.852s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.852s] -- Detecting CXX compile features
+[4.853s] -- Detecting CXX compile features - done
+[4.866s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[6.438s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.858s] -- Configuring done
+[7.863s] -- Generating done
+[7.865s] -- Build files have been written to: /home/user/build/turtlebot3_cartographer
+[7.957s] Invoked command in '/home/user/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3/turtlebot3_cartographer -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_cartographer
+[7.958s] Invoking command in '/home/user/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_cartographer -- -j8 -l8
+[8.137s] Invoked command in '/home/user/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_cartographer -- -j8 -l8
+[8.248s] Invoking command in '/home/user/build/turtlebot3_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/build/turtlebot3_cartographer
+[8.263s] -- Install configuration: ""
+[8.263s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/config
+[8.263s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/config/turtlebot3_lds_2d.lua
+[8.263s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/launch
+[8.263s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/launch/occupancy_grid.launch.py
+[8.264s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/launch/cartographer.launch.py
+[8.264s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/rviz
+[8.265s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/rviz/tb3_cartographer.rviz
+[8.265s] -- Installing: /home/user/install/turtlebot3_cartographer/share/ament_index/resource_index/package_run_dependencies/turtlebot3_cartographer
+[8.266s] -- Installing: /home/user/install/turtlebot3_cartographer/share/ament_index/resource_index/parent_prefix_path/turtlebot3_cartographer
+[8.266s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/ament_prefix_path.sh
+[8.266s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/ament_prefix_path.dsv
+[8.266s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/path.sh
+[8.266s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/environment/path.dsv
+[8.267s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.bash
+[8.267s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.sh
+[8.267s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.zsh
+[8.267s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/local_setup.dsv
+[8.268s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/package.dsv
+[8.268s] -- Installing: /home/user/install/turtlebot3_cartographer/share/ament_index/resource_index/packages/turtlebot3_cartographer
+[8.268s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/cmake/turtlebot3_cartographerConfig.cmake
+[8.268s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/cmake/turtlebot3_cartographerConfig-version.cmake
+[8.268s] -- Installing: /home/user/install/turtlebot3_cartographer/share/turtlebot3_cartographer/package.xml
+[8.271s] Invoked command in '/home/user/build/turtlebot3_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/build/turtlebot3_cartographer

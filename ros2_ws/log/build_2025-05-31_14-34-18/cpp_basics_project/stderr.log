@@ -1,0 +1,162 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In constructor '[01m[KRobotControl::RobotControl(std::shared_ptr<RobotInterface>)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:24:48:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Krobot_interface[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   24 |   RobotControl([01;35m[Kstd::shared_ptr<RobotInterface> robot_interface[m[K) {
+      |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble* RobotControl::get_linear_and_angular_velocities()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:35:32:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   35 |     double velocities_arr[] = {[01;31m[Krobot_interface[m[K->linear_velocity,
+      |                                [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::stop_robot()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:42:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   42 |     [01;31m[Krobot_interface[m[K->linear_velocity = 0;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::move_robot_front(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:47:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   47 |     [01;31m[Krobot_interface[m[K->linear_velocity = linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::move_robot_back(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:51:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   51 |     [01;31m[Krobot_interface[m[K->linear_velocity = -linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::turn_robot_left(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:55:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   55 |     [01;31m[Krobot_interface[m[K->angular_velocity = -angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::turn_robot_right(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:59:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   59 |     [01;31m[Krobot_interface[m[K->angular_velocity = angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::timed_move_front(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:63:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   63 |     [01;31m[Krobot_interface[m[K->linear_velocity = linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::timed_move_back(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:69:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   69 |     [01;31m[Krobot_interface[m[K->linear_velocity = -linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::timed_turn_left(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:75:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   75 |     [01;31m[Krobot_interface[m[K->angular_velocity = -angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::timed_turn_right(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:81:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   81 |     [01;31m[Krobot_interface[m[K->angular_velocity = angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::move_distance_front(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:88:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   88 |     [01;31m[Krobot_interface[m[K->linear_velocity = linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::move_distance_back(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:95:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+   95 |     [01;31m[Krobot_interface[m[K->linear_velocity = -linear_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::turn_angle_left(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:102:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  102 |     [01;31m[Krobot_interface[m[K->angular_velocity = -angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::turn_angle_right(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:109:5:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  109 |     [01;31m[Krobot_interface[m[K->angular_velocity = angular_speed;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |     [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_minimum_scan_angle()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:114:44:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  114 |   double get_minimum_scan_angle() { return [01;31m[Krobot_interface[m[K->scan_angle_min; }
+      |                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_maximum_scan_angle()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:116:44:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  116 |   double get_maximum_scan_angle() { return [01;31m[Krobot_interface[m[K->scan_angle_max; }
+      |                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_angle_increment()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:118:41:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  118 |   double get_angle_increment() { return [01;31m[Krobot_interface[m[K->scan_angle_increment; }
+      |                                         [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                         [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_minimum_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:120:44:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  120 |   double get_minimum_scan_range() { return [01;31m[Krobot_interface[m[K->scan_range_min; }
+      |                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_maximum_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:122:44:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  122 |   double get_maximum_scan_range() { return [01;31m[Krobot_interface[m[K->scan_range_max; }
+      |                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kstd::vector<double, std::allocator<double> > RobotControl::get_all_scan_ranges()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:125:12:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  125 |     return [01;31m[Krobot_interface[m[K->scan_ranges;
+      |            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_scan_range_by_index(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:129:12:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  129 |     return [01;31m[Krobot_interface[m[K->scan_ranges[index];
+      |            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |            [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_front_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:132:42:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  132 |   double get_front_scan_range() { return [01;31m[Krobot_interface[m[K->scan_ranges[0]; }
+      |                                          [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                          [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_back_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:134:41:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  134 |   double get_back_scan_range() { return [01;31m[Krobot_interface[m[K->scan_ranges[360]; }
+      |                                         [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                         [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_left_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:136:41:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  136 |   double get_left_scan_range() { return [01;31m[Krobot_interface[m[K->scan_ranges[180]; }
+      |                                         [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                         [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::get_right_scan_range()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:138:42:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  138 |   double get_right_scan_range() { return [01;31m[Krobot_interface[m[K->scan_ranges[540]; }
+      |                                          [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                          [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble* RobotControl::get_minimum_non_inf_range_and_index()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:142:14:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  142 |     ret[0] = [01;31m[Krobot_interface[m[K->scan_ranges[0];
+      |              [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |              [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble* RobotControl::get_maximum_non_inf_range_and_index()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:156:14:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  156 |     ret[0] = [01;31m[Krobot_interface[m[K->scan_ranges[0];
+      |              [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |              [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kstd::map<int, double> RobotControl::get_current_position()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:170:19:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  170 |     odometry[1] = [01;31m[Krobot_interface[m[K->odom_position_x;
+      |                   [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                   [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kstd::map<int, double> RobotControl::get_current_orientation()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:178:19:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  178 |     odometry[1] = [01;31m[Krobot_interface[m[K->odom_orientation_p;
+      |                   [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                   [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kstd::map<int, double> RobotControl::get_angular_velocities()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:193:29:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  193 |     angular_velocities[1] = [01;31m[Krobot_interface[m[K->imu_angular_velocity_x;
+      |                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                             [32m[KRobotInterface[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kstd::map<int, double> RobotControl::get_linear_acceleration()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:201:30:[m[K [01;31m[Kerror: [m[K'[01m[Krobot_interface[m[K' was not declared in this scope; did you mean '[01m[KRobotInterface[m[K'?
+  201 |     linear_acceleration[1] = [01;31m[Krobot_interface[m[K->imu_linear_acceleration_x;
+      |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                              [32m[KRobotInterface[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,66 @@
+[0.019s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.115s] [ 33%] Built target robot_interface
+[0.116s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[0.122s] [ 55%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[2.818s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_robot_front(double)[m[K':
+[2.818s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:40:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.818s]    40 |   [01;31m[Kprint_velocities[m[K();
+[2.818s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.824s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_robot_back(double)[m[K':
+[2.824s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:47:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.824s]    47 |   [01;31m[Kprint_velocities[m[K();
+[2.824s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.830s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_robot_left(double)[m[K':
+[2.830s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:54:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.830s]    54 |   [01;31m[Kprint_velocities[m[K();
+[2.830s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.836s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_robot_right(double)[m[K':
+[2.836s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:61:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.836s]    61 |   [01;31m[Kprint_velocities[m[K();
+[2.836s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.842s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_move_front(double, int)[m[K':
+[2.842s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:69:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.842s]    69 |   [01;31m[Kprint_velocities[m[K();
+[2.842s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.848s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_move_back(double, int)[m[K':
+[2.848s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:79:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.848s]    79 |   [01;31m[Kprint_velocities[m[K();
+[2.848s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.854s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_turn_left(double, int)[m[K':
+[2.854s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:89:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.854s]    89 |   [01;31m[Kprint_velocities[m[K();
+[2.854s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.860s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_turn_right(double, int)[m[K':
+[2.860s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:99:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.860s]    99 |   [01;31m[Kprint_velocities[m[K();
+[2.860s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.865s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_distance_front(double, double)[m[K':
+[2.866s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:111:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.866s]   111 |   [01;31m[Kprint_velocities[m[K();
+[2.866s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.872s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_distance_back(double, double)[m[K':
+[2.872s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:123:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.872s]   123 |   [01;31m[Kprint_velocities[m[K();
+[2.872s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.878s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_angle_left(double, double)[m[K':
+[2.878s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:135:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.878s]   135 |   [01;31m[Kprint_velocities[m[K();
+[2.878s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.883s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_angle_right(double, double)[m[K':
+[2.883s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:147:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+[2.884s]   147 |   [01;31m[Kprint_velocities[m[K();
+[2.884s]       |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.899s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid test()[m[K':
+[2.899s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:253:20:[m[K [01;31m[Kerror: [m[K'[01m[KLINEAR_MOVEMENT_SPEED[m[K' was not declared in this scope
+[2.899s]   253 |   move_robot_front([01;31m[KLINEAR_MOVEMENT_SPEED[m[K);
+[2.899s]       |                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.908s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:276:19:[m[K [01;31m[Kerror: [m[K'[01m[KANGULAR_MOVEMENT_SPEED[m[K' was not declared in this scope
+[2.908s]   276 |   turn_robot_left([01;31m[KANGULAR_MOVEMENT_SPEED[m[K);
+[2.909s]       |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.453s] gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+[3.453s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+[3.453s] gmake[1]: *** Waiting for unfinished jobs....
+[3.738s] [ 66%] [32m[1mLinking CXX executable robot_control_classed[0m
+[4.269s] [ 77%] Built target robot_control_classed
+[4.270s] gmake: *** [Makefile:146: all] Error 2
+[4.272s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

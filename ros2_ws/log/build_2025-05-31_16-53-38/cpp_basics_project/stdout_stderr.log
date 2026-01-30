@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 66%] Built target robot_interface
+[ 66%] Built target robot_control_noclass
+[ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:328:34:[m[K [01;31m[Kerror: [m[Kconversion from '[01m[KRobotControl*[m[K' to non-scalar type '[01m[KRobotControl[m[K' requested
+  328 |     RobotControl robot_control = [01;31m[Knew RobotControl(robot_interface)[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

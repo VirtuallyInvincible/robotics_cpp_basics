@@ -1,0 +1,8 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::perform_direction_tracking()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:346:18:[m[K [01;31m[Kerror: [m[K'[01m[Koritentations[m[K' was not declared in this scope; did you mean '[01m[Korientations[m[K'?
+  346 |     double yaw = [01;31m[Koritentations[m[K[3];
+      |                  [01;31m[K^~~~~~~~~~~~~[m[K
+      |                  [32m[Korientations[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

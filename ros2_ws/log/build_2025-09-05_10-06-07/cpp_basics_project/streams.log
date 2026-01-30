@@ -1,0 +1,30 @@
+[0.082s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.177s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.233s] [ 11%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[0.234s] [ 77%] Built target robot_control_noclass
+[0.234s] [ 77%] Built target robot_interface
+[4.550s] [ 88%] [32m[1mLinking CXX executable robot_control_classed[0m
+[6.240s] [100%] Built target robot_control_classed
+[6.253s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[6.343s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/cpp_basics_project
+[6.353s] -- Install configuration: ""
+[6.353s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/lib/cpp_basics_project/robot_interface
+[6.353s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/lib/cpp_basics_project/robot_control_noclass
+[6.353s] -- Installing: /home/user/ros2_ws/install/cpp_basics_project/lib/cpp_basics_project/robot_control_classed
+[6.366s] -- Set runtime path of "/home/user/ros2_ws/install/cpp_basics_project/lib/cpp_basics_project/robot_control_classed" to ""
+[6.366s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/ament_index/resource_index/package_run_dependencies/cpp_basics_project
+[6.366s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/ament_index/resource_index/parent_prefix_path/cpp_basics_project
+[6.366s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/environment/ament_prefix_path.sh
+[6.366s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/environment/ament_prefix_path.dsv
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/environment/path.sh
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/environment/path.dsv
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/local_setup.bash
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/local_setup.sh
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/local_setup.zsh
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/local_setup.dsv
+[6.367s] -- Installing: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/package.dsv
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/ament_index/resource_index/packages/cpp_basics_project
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/cmake/cpp_basics_projectConfig.cmake
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/cmake/cpp_basics_projectConfig-version.cmake
+[6.367s] -- Up-to-date: /home/user/ros2_ws/install/cpp_basics_project/share/cpp_basics_project/package.xml
+[6.369s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/cpp_basics_project

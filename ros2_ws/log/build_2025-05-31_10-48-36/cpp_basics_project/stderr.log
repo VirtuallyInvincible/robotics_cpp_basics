@@ -1,0 +1,85 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kdouble* get_all_scan_ranges()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:113:57:[m[K [01;31m[Kerror: [m[Kcannot convert '[01m[Kstd::vector<double, std::allocator<double> >[m[K' to '[01m[Kdouble*[m[K' in return
+  113 | double *get_all_scan_ranges() { return [01;31m[Krobot_interface->scan_ranges[m[K; }
+      |                                        [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+      |                                                         [01;31m[K|[m[K
+      |                                                         [01;31m[Kstd::vector<double, std::allocator<double> >[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kdouble* get_minimum_non_inf_range_and_index()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:132:45:[m[K [01;31m[Kerror: [m[K'[01m[Kinf[m[K' was not declared in this scope; did you mean '[01m[Kynf[m[K'?
+  132 |     if (robot_interface->scan_ranges[i] != -[01;31m[Kinf[m[K &&
+      |                                             [01;31m[K^~~[m[K
+      |                                             [32m[Kynf[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kdouble* get_maximum_non_inf_range_and_index()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:146:44:[m[K [01;31m[Kerror: [m[K'[01m[Kinf[m[K' was not declared in this scope; did you mean '[01m[Kynf[m[K'?
+  146 |     if (robot_interface->scan_ranges[i] != [01;31m[Kinf[m[K &&
+      |                                            [01;31m[K^~~[m[K
+      |                                            [32m[Kynf[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K At global scope:
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:155:1:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' does not name a type
+  155 | [01;31m[Kmap[m[K<int, double> get_current_position() {
+      | [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:163:1:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' does not name a type
+  163 | [01;31m[Kmap[m[K<int, double> get_current_orientation() {
+      | [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:171:31:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' was not declared in this scope
+  171 | double get_euclidean_distance([01;31m[Kmap[m[K<int, double> position_1,
+      |                               [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:171:31:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/11/map:61[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:3[m[K:
+[01m[K/usr/include/c++/11/bits/stl_map.h:100:11:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::map[m[K'
+  100 |     class [01;36m[Kmap[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:3[m[K:
+[01m[K/usr/include/c++/11/map:78:13:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::pmr::map[m[K'
+   78 |       using [01;36m[Kmap[m[K
+      |             [01;36m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:171:35:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kint[m[K'
+  171 | double get_euclidean_distance(map<[01;31m[Kint[m[K, double> position_1,
+      |                                   [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:171:40:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kdouble[m[K'
+  171 | double get_euclidean_distance(map<int, [01;31m[Kdouble[m[K> position_1,
+      |                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:172:31:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' was not declared in this scope
+  172 |                               [01;31m[Kmap[m[K<int, double> position_2){
+      |                               [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:172:31:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/11/map:61[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:3[m[K:
+[01m[K/usr/include/c++/11/bits/stl_map.h:100:11:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::map[m[K'
+  100 |     class [01;36m[Kmap[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:3[m[K:
+[01m[K/usr/include/c++/11/map:78:13:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::pmr::map[m[K'
+   78 |       using [01;36m[Kmap[m[K
+      |             [01;36m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:172:35:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kint[m[K'
+  172 |                               map<[01;31m[Kint[m[K, double> position_2){
+      |                                   [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:172:40:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kdouble[m[K'
+  172 |                               map<int, [01;31m[Kdouble[m[K> position_2){
+      |                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:172:58:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  172 |                               map<int, double> position_2[01;31m[K)[m[K{
+      |                                                          [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:177:1:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' does not name a type
+  177 | [01;31m[Kmap[m[K<int, double> get_angular_velocities() {
+      | [01;31m[K^~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:185:1:[m[K [01;31m[Kerror: [m[K'[01m[Kmap[m[K' does not name a type
+  185 | [01;31m[Kmap[m[K<int, double> get_linear_acceleration() {
+      | [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

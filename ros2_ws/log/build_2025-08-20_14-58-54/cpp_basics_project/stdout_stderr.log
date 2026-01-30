@@ -1,0 +1,29 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 33%] Built target robot_control_noclass
+[ 66%] Built target robot_interface
+[ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:301:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before '[01m[K[[m[K' token
+  301 |   double[01;31m[K[[m[K] _get_front_laser_scans() {
+      |         [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:317:33:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Klaser_scans[m[K'
+  317 |   double _get_min_scan(double[] [01;31m[Klaser_scans[m[K) {
+      |                                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:327:50:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Klaser_scans[m[K'
+  327 |   void _check_obstacle(double min_scan, double[] [01;31m[Klaser_scans[m[K) {
+      |                                                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:296:36:[m[K [01;31m[Kerror: [m[K'[01m[K_get_front_laser_scans[m[K' was not declared in this scope; did you mean '[01m[Kfront_laser_scans[m[K'?
+  296 |     double front_laser_scans[90] = [01;31m[K_get_front_laser_scans[m[K();
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[Kfront_laser_scans[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::_get_min_scan(double*)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:320:22:[m[K [01;31m[Kerror: [m[K'[01m[Klaser_scans[m[K' was not declared in this scope
+  320 |       if (std::isinf([01;31m[Klaser_scans[m[K[j] == false) && laser_scans[j] < min_scan) {
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double, double*)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:335:22:[m[K [01;31m[Kerror: [m[K'[01m[Klaser_scans[m[K' was not declared in this scope
+  335 |       if (std::isinf([01;31m[Klaser_scans[m[K[j] == false)) {
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

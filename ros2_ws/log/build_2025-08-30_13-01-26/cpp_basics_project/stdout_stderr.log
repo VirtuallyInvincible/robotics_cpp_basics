@@ -1,0 +1,59 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_control_noclass[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 33%] Built target robot_interface
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_robot_front(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:43:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   43 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_robot_back(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:50:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   50 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_robot_left(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:57:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   57 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_robot_right(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:64:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   64 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_move_front(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:72:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   72 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_move_back(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:82:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   82 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_turn_left(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:92:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+   92 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid timed_turn_right(double, int)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:102:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  102 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_distance_front(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:114:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  114 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid move_distance_back(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:126:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  126 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_angle_left(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:138:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  138 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kvoid turn_angle_right(double, double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:150:3:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  150 |   [01;31m[Kprint_velocities[m[K();
+      |   [01;31m[K^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 66%] [32m[1mLinking CXX executable robot_control_classed[0m
+[ 77%] Built target robot_control_classed
+gmake: *** [Makefile:146: all] Error 2

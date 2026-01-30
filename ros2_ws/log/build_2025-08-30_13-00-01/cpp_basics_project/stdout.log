@@ -1,0 +1,5 @@
+[ 33%] Built target robot_interface
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable robot_control_classed[0m
+[ 77%] Built target robot_control_classed

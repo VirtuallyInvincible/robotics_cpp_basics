@@ -1,0 +1,27 @@
+[ 33%] Built target robot_interface
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:632:34:[m[K [01;31m[Kerror: [m[Kexpected identifier before '[01m[Kfalse[m[K'
+  632 |   std::atomic<bool> hasUserInput([01;31m[Kfalse[m[K);
+      |                                  [01;31m[K^~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:632:34:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Kfalse[m[K'
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:618:23:[m[K [01;31m[Kerror: [m[Kcannot convert '[01m[KRobotControl::hasUserInput[m[K' from type '[01m[Kstd::atomic<bool> (RobotControl::)(int)[m[K' to type '[01m[Kbool[m[K'
+  618 |       if (hasUserInput[01;31m[K)[m[K {
+      |                       [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:619:9:[m[K [01;31m[Kerror: [m[Kinvalid use of member function '[01m[Kstd::atomic<bool> RobotControl::hasUserInput(int)[m[K' (did you forget the '[01m[K()[m[K' ?)
+  619 |         [01;31m[KhasUserInput[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In static member function '[01m[Kstatic void RobotControl::inputThread()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:645:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::userInput[m[K' in static member function
+  645 |       [01;31m[KuserInput[m[K = tmp;
+      |       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:633:15:[m[K [01;36m[Knote: [m[Kdeclared here
+  633 |   std::string [01;36m[KuserInput[m[K;
+      |               [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:646:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member function '[01m[Kstd::atomic<bool> RobotControl::hasUserInput(int)[m[K' (did you forget the '[01m[K()[m[K' ?)
+  646 |       [01;31m[KhasUserInput[m[K = true;
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

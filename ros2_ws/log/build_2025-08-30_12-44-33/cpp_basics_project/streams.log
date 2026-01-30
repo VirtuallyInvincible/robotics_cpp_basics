@@ -1,0 +1,28 @@
+[0.055s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.137s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.165s] [ 33%] Built target robot_interface
+[0.211s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[0.217s] [ 77%] Built target robot_control_noclass
+[3.900s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In static member function '[01m[Kstatic void RobotControl::inputThread()[m[K':
+[3.900s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:644:5:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::hasUserInput[m[K' in static member function
+[3.900s]   644 |     [01;31m[KhasUserInput[m[K = false;
+[3.900s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[3.900s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:26:21:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.901s]    26 |   std::atomic<bool> [01;36m[KhasUserInput[m[K{false};
+[3.901s]       |                     [01;36m[K^~~~~~~~~~~~[m[K
+[3.901s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:648:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::userInput[m[K' in static member function
+[3.901s]   648 |       [01;31m[KuserInput[m[K = tmp;
+[3.901s]       |       [01;31m[K^~~~~~~~~[m[K
+[3.901s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:27:15:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.901s]    27 |   std::string [01;36m[KuserInput[m[K;
+[3.901s]       |               [01;36m[K^~~~~~~~~[m[K
+[3.901s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:649:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::hasUserInput[m[K' in static member function
+[3.901s]   649 |       [01;31m[KhasUserInput[m[K = true;
+[3.901s]       |       [01;31m[K^~~~~~~~~~~~[m[K
+[3.902s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:26:21:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.902s]    26 |   std::atomic<bool> [01;36m[KhasUserInput[m[K{false};
+[3.902s]       |                     [01;36m[K^~~~~~~~~~~~[m[K
+[4.740s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.741s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.742s] gmake: *** [Makefile:146: all] Error 2
+[4.749s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

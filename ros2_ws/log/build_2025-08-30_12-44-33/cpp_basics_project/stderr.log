@@ -1,0 +1,22 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In static member function '[01m[Kstatic void RobotControl::inputThread()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:644:5:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::hasUserInput[m[K' in static member function
+  644 |     [01;31m[KhasUserInput[m[K = false;
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:26:21:[m[K [01;36m[Knote: [m[Kdeclared here
+   26 |   std::atomic<bool> [01;36m[KhasUserInput[m[K{false};
+      |                     [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:648:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::userInput[m[K' in static member function
+  648 |       [01;31m[KuserInput[m[K = tmp;
+      |       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:27:15:[m[K [01;36m[Knote: [m[Kdeclared here
+   27 |   std::string [01;36m[KuserInput[m[K;
+      |               [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:649:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::hasUserInput[m[K' in static member function
+  649 |       [01;31m[KhasUserInput[m[K = true;
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:26:21:[m[K [01;36m[Knote: [m[Kdeclared here
+   26 |   std::atomic<bool> [01;36m[KhasUserInput[m[K{false};
+      |                     [01;36m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

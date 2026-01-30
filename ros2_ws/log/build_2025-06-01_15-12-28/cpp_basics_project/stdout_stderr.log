@@ -1,0 +1,21 @@
+[ 33%] Built target robot_interface
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::test()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:220:5:[m[K [01;31m[Kerror: [m[K'[01m[Ksleep_ms[m[K' was not declared in this scope; did you mean '[01m[Ksleep[m[K'?
+  220 |     [01;31m[Ksleep_ms[m[K(1000);
+      |     [01;31m[K^~~~~~~~[m[K
+      |     [32m[Ksleep[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:308:12:[m[K [01;31m[Kerror: [m[Kstorage size of '[01m[Kfront_laser_scans[m[K' isn't known
+  308 |     double [01;31m[Kfront_laser_scans[m[K[];
+      |            [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:318:23:[m[K [01;31m[Kerror: [m[K'[01m[Kcmath[m[K' has not been declared
+  318 |     double min_scan = [01;31m[Kcmath[m[K::infinity;
+      |                       [01;31m[K^~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:322:9:[m[K [01;31m[Kerror: [m[K'[01m[Kscan_range[m[K' was not declared in this scope
+  322 |         [01;31m[Kscan_range[m[K = front_laser_scans[j];
+      |         [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

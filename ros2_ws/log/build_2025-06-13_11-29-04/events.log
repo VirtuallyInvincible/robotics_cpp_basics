@@ -1,0 +1,207 @@
+[0.000000] (-) TimerEvent: {}
+[0.000528] (cpp_basics_project) JobQueued: {'identifier': 'cpp_basics_project', 'dependencies': OrderedDict()}
+[0.000733] (cpp_basics_project) JobStarted: {'identifier': 'cpp_basics_project'}
+[0.031641] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'cmake'}
+[0.033668] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'build'}
+[0.034402] (cpp_basics_project) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/cpp_basics_project', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/cpp_basics_project', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://4_xterm:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '4_xterm'), ('PWD', '/home/user/ros2_ws/build/cpp_basics_project'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/home/user/ros2_ws/install/cpp_basics_project:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/user/ros2_ws/install/cpp_basics_project:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/stereo_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_srvs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/shape_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/nav_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/actionlib_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/statistics_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/composition_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '4_xterm'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://4_xterm:11311'), ('ROS_HOSTNAME', '4_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/visualization_msgs/lib:/home/simulations/ros2_sims_ws/install/test_msgs/lib:/home/simulations/ros2_sims_ws/install/example_interfaces/lib:/home/simulations/ros2_sims_ws/install/action_msgs/lib:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/lib:/home/simulations/ros2_sims_ws/install/trajectory_msgs/lib:/home/simulations/ros2_sims_ws/install/stereo_msgs/lib:/home/simulations/ros2_sims_ws/install/std_srvs/lib:/home/simulations/ros2_sims_ws/install/shape_msgs/lib:/home/simulations/ros2_sims_ws/install/sensor_msgs/lib:/home/simulations/ros2_sims_ws/install/nav_msgs/lib:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/lib:/home/simulations/ros2_sims_ws/install/geometry_msgs/lib:/home/simulations/ros2_sims_ws/install/actionlib_msgs/lib:/home/simulations/ros2_sims_ws/install/std_msgs/lib:/home/simulations/ros2_sims_ws/install/statistics_msgs/lib:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/lib:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/lib:/home/simulations/ros2_sims_ws/install/composition_interfaces/lib:/home/simulations/ros2_sims_ws/install/rcl_interfaces/lib:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/lib:/home/simulations/ros2_sims_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '918267'), ('SLOT_PREFIX', 'b0e7d8ce-09af-4951-a24c-011a90124673'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25872'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20004'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.099758] (-) TimerEvent: {}
+[0.200037] (-) TimerEvent: {}
+[0.288000] (cpp_basics_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target robot_control_classed\x1b[0m\n'}
+[0.300141] (-) TimerEvent: {}
+[0.400416] (-) TimerEvent: {}
+[0.443488] (cpp_basics_project) StdoutLine: {'line': b'[ 66%] Built target robot_control_noclass\n'}
+[0.443711] (cpp_basics_project) StdoutLine: {'line': b'[ 66%] Built target robot_interface\n'}
+[0.443850] (cpp_basics_project) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o\x1b[0m\n'}
+[0.500520] (-) TimerEvent: {}
+[0.600824] (-) TimerEvent: {}
+[0.701134] (-) TimerEvent: {}
+[0.801439] (-) TimerEvent: {}
+[0.901741] (-) TimerEvent: {}
+[1.002043] (-) TimerEvent: {}
+[1.102385] (-) TimerEvent: {}
+[1.202813] (-) TimerEvent: {}
+[1.303160] (-) TimerEvent: {}
+[1.403459] (-) TimerEvent: {}
+[1.503746] (-) TimerEvent: {}
+[1.604126] (-) TimerEvent: {}
+[1.704449] (-) TimerEvent: {}
+[1.804730] (-) TimerEvent: {}
+[1.905046] (-) TimerEvent: {}
+[2.005348] (-) TimerEvent: {}
+[2.105643] (-) TimerEvent: {}
+[2.206070] (-) TimerEvent: {}
+[2.306361] (-) TimerEvent: {}
+[2.406658] (-) TimerEvent: {}
+[2.506955] (-) TimerEvent: {}
+[2.607257] (-) TimerEvent: {}
+[2.707554] (-) TimerEvent: {}
+[2.807851] (-) TimerEvent: {}
+[2.908157] (-) TimerEvent: {}
+[3.008594] (-) TimerEvent: {}
+[3.108907] (-) TimerEvent: {}
+[3.209220] (-) TimerEvent: {}
+[3.309559] (-) TimerEvent: {}
+[3.409944] (-) TimerEvent: {}
+[3.510343] (-) TimerEvent: {}
+[3.610666] (-) TimerEvent: {}
+[3.710986] (-) TimerEvent: {}
+[3.811306] (-) TimerEvent: {}
+[3.911653] (-) TimerEvent: {}
+[4.012029] (-) TimerEvent: {}
+[4.112342] (-) TimerEvent: {}
+[4.212649] (-) TimerEvent: {}
+[4.312959] (-) TimerEvent: {}
+[4.413272] (-) TimerEvent: {}
+[4.514164] (-) TimerEvent: {}
+[4.614500] (-) TimerEvent: {}
+[4.714805] (-) TimerEvent: {}
+[4.731745] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:22:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kstring\x1b[m\x1b[K' does not name a type; did you mean '\x1b[01m\x1b[Kstdin\x1b[m\x1b[K'?\n"}
+[4.731963] (cpp_basics_project) StderrLine: {'line': b'   22 |   \x1b[01;31m\x1b[Kstring\x1b[m\x1b[K const OBSTACLE_DISTANCE_THRESHOLD = 0.3;\n'}
+[4.732033] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.732086] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kstdin\x1b[m\x1b[K\n'}
+[4.762128] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:\x1b[m\x1b[K In member function '\x1b[01m\x1b[Kvoid RobotControl::perform_direction_tracking()\x1b[m\x1b[K':\n"}
+[4.762309] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:345:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Koritentations\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Korientations\x1b[m\x1b[K'?\n"}
+[4.762385] (cpp_basics_project) StderrLine: {'line': b'  345 |     double yaw = \x1b[01;31m\x1b[Koritentations\x1b[m\x1b[K[3];\n'}
+[4.762499] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.762566] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[32m\x1b[Korientations\x1b[m\x1b[K\n'}
+[4.762632] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:346:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kstring\x1b[m\x1b[K' was not declared in this scope\n"}
+[4.762699] (cpp_basics_project) StderrLine: {'line': b'  346 |     \x1b[01;31m\x1b[Kstring\x1b[m\x1b[K direction;\n'}
+[4.762764] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.763497] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:346:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksuggested alternatives:\n'}
+[4.763724] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iosfwd:39\x1b[m\x1b[K,\n'}
+[4.763798] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:40\x1b[m\x1b[K,\n'}
+[4.763865] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[4.763930] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[4.763994] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[4.764059] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[4.764124] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stringfwd.h:79:33:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K'\n"}
+[4.764188] (cpp_basics_project) StderrLine: {'line': b'   79 |   typedef basic_string<char>    \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K;\n'}
+[4.764251] (cpp_basics_project) StderrLine: {'line': b'      |                                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.764314] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[4.764378] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[4.764440] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[4.764504] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[4.764567] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[4.764630] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[4.764693] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/string:67:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::pmr::string\x1b[m\x1b[K'\n"}
+[4.764754] (cpp_basics_project) StderrLine: {'line': b'   67 |     using \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K    = basic_string<char>;\n'}
+[4.764817] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.768473] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:348:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.769090] (cpp_basics_project) StderrLine: {'line': b'  348 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "-N-";\n'}
+[4.769158] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.769219] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.773101] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:350:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.773225] (cpp_basics_project) StderrLine: {'line': b'  350 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "NNW";\n'}
+[4.773302] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.773363] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.778356] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:352:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.778459] (cpp_basics_project) StderrLine: {'line': b'  352 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "N-W";\n'}
+[4.778526] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.778591] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.783578] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:354:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.783709] (cpp_basics_project) StderrLine: {'line': b'  354 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "WNW";\n'}
+[4.783766] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.783817] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.788353] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:356:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.788469] (cpp_basics_project) StderrLine: {'line': b'  356 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "-W-";\n'}
+[4.788551] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.788616] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.793568] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:358:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.793674] (cpp_basics_project) StderrLine: {'line': b'  358 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "WSW";\n'}
+[4.793737] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.793798] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.797966] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:360:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.798085] (cpp_basics_project) StderrLine: {'line': b'  360 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "S-W";\n'}
+[4.798149] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.798211] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.802492] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:362:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.802578] (cpp_basics_project) StderrLine: {'line': b'  362 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "SSW";\n'}
+[4.802640] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.802707] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.807578] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:364:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.807686] (cpp_basics_project) StderrLine: {'line': b'  364 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "-S-";\n'}
+[4.807755] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.807820] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.812212] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:366:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.812314] (cpp_basics_project) StderrLine: {'line': b'  366 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "SSE";\n'}
+[4.812379] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.812444] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.814990] (-) TimerEvent: {}
+[4.817688] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:368:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.817805] (cpp_basics_project) StderrLine: {'line': b'  368 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "S-E";\n'}
+[4.817876] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.817940] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.822751] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:370:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.822868] (cpp_basics_project) StderrLine: {'line': b'  370 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "ESE";\n'}
+[4.822946] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.823012] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.827277] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:372:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.827360] (cpp_basics_project) StderrLine: {'line': b'  372 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "-E-";\n'}
+[4.827422] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.827483] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.831814] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:374:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.831899] (cpp_basics_project) StderrLine: {'line': b'  374 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "ENE";\n'}
+[4.831978] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.832035] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.836809] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:376:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.836899] (cpp_basics_project) StderrLine: {'line': b'  376 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "N-E";\n'}
+[4.836964] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.837027] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.841334] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:378:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.841449] (cpp_basics_project) StderrLine: {'line': b'  378 |       \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K = "NNE";\n'}
+[4.841518] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.841583] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.846316] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:380:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kdirection\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Ksigaction\x1b[m\x1b[K'?\n"}
+[4.846556] (cpp_basics_project) StderrLine: {'line': b'  380 |     std::cout << \x1b[01;31m\x1b[Kdirection\x1b[m\x1b[K << std::endl;\n'}
+[4.846693] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.846802] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[32m\x1b[Ksigaction\x1b[m\x1b[K\n'}
+[4.859790] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:\x1b[m\x1b[K In member function '\x1b[01m\x1b[Kvoid RobotControl::run_naive_obstacle_avoider()\x1b[m\x1b[K':\n"}
+[4.859915] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:437:23:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[KOBSTACLE_DISTANCE_THRESHOLD\x1b[m\x1b[K' was not declared in this scope\n"}
+[4.859990] (cpp_basics_project) StderrLine: {'line': b'  437 |       if (min_front > \x1b[01;31m\x1b[KOBSTACLE_DISTANCE_THRESHOLD\x1b[m\x1b[K) {\n'}
+[4.860054] (cpp_basics_project) StderrLine: {'line': b'      |                       \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.860908] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:467:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kstring\x1b[m\x1b[K' was not declared in this scope\n"}
+[4.860987] (cpp_basics_project) StderrLine: {'line': b'  467 |       \x1b[01;31m\x1b[Kstring\x1b[m\x1b[K angular_velocity = angular_velocities[1] + ", " +\n'}
+[4.861050] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.861111] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:467:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksuggested alternatives:\n'}
+[4.861173] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iosfwd:39\x1b[m\x1b[K,\n'}
+[4.861233] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:40\x1b[m\x1b[K,\n'}
+[4.861294] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[4.861361] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[4.861420] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[4.861480] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[4.861540] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stringfwd.h:79:33:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K'\n"}
+[4.861600] (cpp_basics_project) StderrLine: {'line': b'   79 |   typedef basic_string<char>    \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K;\n'}
+[4.861659] (cpp_basics_project) StderrLine: {'line': b'      |                                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.861719] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[4.861781] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[4.861841] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[4.861900] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[4.861958] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[4.862042] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[4.862102] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/string:67:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::pmr::string\x1b[m\x1b[K'\n"}
+[4.862161] (cpp_basics_project) StderrLine: {'line': b'   67 |     using \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K    = basic_string<char>;\n'}
+[4.862228] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.867633] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:470:44:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Kangular_velocity\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Kangular_velocities\x1b[m\x1b[K'?\n"}
+[4.867777] (cpp_basics_project) StderrLine: {'line': b'  470 |       std::cout << "Angular velocity: " << \x1b[01;31m\x1b[Kangular_velocity\x1b[m\x1b[K << std::endl;\n'}
+[4.867842] (cpp_basics_project) StderrLine: {'line': b'      |                                            \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.867904] (cpp_basics_project) StderrLine: {'line': b'      |                                            \x1b[32m\x1b[Kangular_velocities\x1b[m\x1b[K\n'}
+[4.867964] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:474:14:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected '\x1b[01m\x1b[K;\x1b[m\x1b[K' before '\x1b[01m\x1b[Klinear_acceleration\x1b[m\x1b[K'\n"}
+[4.868026] (cpp_basics_project) StderrLine: {'line': b'  474 |       string \x1b[01;31m\x1b[Klinear_acceleration\x1b[m\x1b[K = linear_acceleration_values[0] + ", " +\n'}
+[4.868094] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.874500] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:477:47:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K'\x1b[01m\x1b[Klinear_acceleration\x1b[m\x1b[K' was not declared in this scope; did you mean '\x1b[01m\x1b[Kget_linear_acceleration\x1b[m\x1b[K'?\n"}
+[4.874635] (cpp_basics_project) StderrLine: {'line': b'  477 |       std::cout << "Linear acceleration: " << \x1b[01;31m\x1b[Klinear_acceleration\x1b[m\x1b[K << std::endl;\n'}
+[4.874708] (cpp_basics_project) StderrLine: {'line': b'      |                                               \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.874775] (cpp_basics_project) StderrLine: {'line': b'      |                                               \x1b[32m\x1b[Kget_linear_acceleration\x1b[m\x1b[K\n'}
+[4.915108] (-) TimerEvent: {}
+[5.015410] (-) TimerEvent: {}
+[5.115722] (-) TimerEvent: {}
+[5.216027] (-) TimerEvent: {}
+[5.316646] (-) TimerEvent: {}
+[5.416961] (-) TimerEvent: {}
+[5.431807] (cpp_basics_project) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1\n'}
+[5.432082] (cpp_basics_project) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2\n'}
+[5.432201] (cpp_basics_project) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.434040] (cpp_basics_project) CommandEnded: {'returncode': 2}
+[5.517068] (-) TimerEvent: {}
+[5.535772] (cpp_basics_project) JobEnded: {'identifier': 'cpp_basics_project', 'rc': 2}
+[5.546258] (-) EventReactorShutdown: {}

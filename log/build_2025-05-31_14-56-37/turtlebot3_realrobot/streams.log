@@ -1,0 +1,70 @@
+[0.414s] Invoking command in '/home/user/build/turtlebot3_realrobot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3_ros2/turtlebot3_realrobot -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_realrobot
+[7.897s] -- The C compiler identification is GNU 11.4.0
+[7.897s] -- The CXX compiler identification is GNU 11.4.0
+[7.897s] -- Detecting C compiler ABI info
+[7.897s] -- Detecting C compiler ABI info - done
+[7.898s] -- Check for working C compiler: /usr/bin/cc - skipped
+[7.898s] -- Detecting C compile features
+[7.898s] -- Detecting C compile features - done
+[7.898s] -- Detecting CXX compiler ABI info
+[7.898s] -- Detecting CXX compiler ABI info - done
+[7.898s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[7.898s] -- Detecting CXX compile features
+[7.898s] -- Detecting CXX compile features - done
+[7.899s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[7.899s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.899s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[8.304s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.392s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.493s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.668s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.801s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.461s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[9.594s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[10.417s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.520s] -- Found FastRTPS: /opt/ros/humble/include  
+[10.796s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.962s] -- Looking for pthread.h
+[11.218s] -- Looking for pthread.h - found
+[11.218s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.344s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.345s] -- Found Threads: TRUE  
+[11.912s] -- Found geometry_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/geometry_msgs/share/geometry_msgs/cmake)
+[12.036s] -- Found nav_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/nav_msgs/share/nav_msgs/cmake)
+[12.273s] -- Found sensor_msgs: 4.2.3 (/home/simulations/ros2_sims_ws/install/sensor_msgs/share/sensor_msgs/cmake)
+[12.459s] -- Found tf2: 0.25.6 (/opt/ros/humble/share/tf2/cmake)
+[12.505s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[12.742s] -- Added test 'flake8' to check Python code syntax and style conventions
+[12.744s] -- Added test 'lint_cmake' to check CMake code style
+[12.746s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[12.749s] -- Added test 'xmllint' to check XML markup files
+[12.753s] -- Configuring done
+[12.761s] -- Generating done
+[12.763s] -- Build files have been written to: /home/user/build/turtlebot3_realrobot
+[12.775s] Invoked command in '/home/user/build/turtlebot3_realrobot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/simulation_ws/src/turtlebot3_ros2/turtlebot3_realrobot -DCMAKE_INSTALL_PREFIX=/home/user/install/turtlebot3_realrobot
+[12.777s] Invoking command in '/home/user/build/turtlebot3_realrobot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_realrobot -- -j8 -l8
+[12.893s] Invoked command in '/home/user/build/turtlebot3_realrobot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/build/turtlebot3_realrobot -- -j8 -l8
+[13.192s] Invoking command in '/home/user/build/turtlebot3_realrobot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/build/turtlebot3_realrobot
+[13.301s] -- Install configuration: ""
+[13.301s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//launch
+[13.301s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//launch/rviz.launch.py
+[13.301s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//launch/robot_state_publisher.launch.py
+[13.301s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//launch/main_turtlebot3_lab.launch.xml
+[13.305s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//rviz
+[13.306s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot//rviz/tb3_burger.rviz
+[13.306s] -- Installing: /home/user/install/turtlebot3_realrobot/share/ament_index/resource_index/package_run_dependencies/turtlebot3_realrobot
+[13.307s] -- Installing: /home/user/install/turtlebot3_realrobot/share/ament_index/resource_index/parent_prefix_path/turtlebot3_realrobot
+[13.307s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/environment/ament_prefix_path.sh
+[13.307s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/environment/ament_prefix_path.dsv
+[13.307s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/environment/path.sh
+[13.308s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/environment/path.dsv
+[13.309s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/local_setup.bash
+[13.309s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/local_setup.sh
+[13.309s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/local_setup.zsh
+[13.309s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/local_setup.dsv
+[13.311s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/package.dsv
+[13.311s] -- Installing: /home/user/install/turtlebot3_realrobot/share/ament_index/resource_index/packages/turtlebot3_realrobot
+[13.311s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/cmake/turtlebot3_realrobotConfig.cmake
+[13.312s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/cmake/turtlebot3_realrobotConfig-version.cmake
+[13.312s] -- Installing: /home/user/install/turtlebot3_realrobot/share/turtlebot3_realrobot/package.xml
+[13.318s] Invoked command in '/home/user/build/turtlebot3_realrobot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/build/turtlebot3_realrobot

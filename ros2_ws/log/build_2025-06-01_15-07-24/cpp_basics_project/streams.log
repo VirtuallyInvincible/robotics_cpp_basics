@@ -1,0 +1,24 @@
+[0.173s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[2.598s] [ 33%] Built target robot_interface
+[2.626s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[2.670s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[13.488s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::test()[m[K':
+[13.488s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:220:5:[m[K [01;31m[Kerror: [m[K'[01m[Ksleep_ms[m[K' was not declared in this scope; did you mean '[01m[Ksleep[m[K'?
+[13.488s]   220 |     [01;31m[Ksleep_ms[m[K(1000);
+[13.488s]       |     [01;31m[K^~~~~~~~[m[K
+[13.488s]       |     [32m[Ksleep[m[K
+[13.496s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[13.496s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:308:12:[m[K [01;31m[Kerror: [m[Kstorage size of '[01m[Kfront_laser_scans[m[K' isn't known
+[13.496s]   308 |     double [01;31m[Kfront_laser_scans[m[K[];
+[13.496s]       |            [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[13.499s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:318:23:[m[K [01;31m[Kerror: [m[K'[01m[Kcmath[m[K' has not been declared
+[13.499s]   318 | min_scan = [01;31m[Kcmath[m[K::infinity;
+[13.499s]       |            [01;31m[K^~~~~[m[K
+[13.499s] 
+[13.516s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:322:9:[m[K [01;31m[Kerror: [m[K'[01m[Kscan_range[m[K' was not declared in this scope
+[13.516s]   322 |         [01;31m[Kscan_range[m[K = front_laser_scans[j];
+[13.516s]       |         [01;31m[K^~~~~~~~~~[m[K
+[14.187s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[14.188s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[14.188s] gmake: *** [Makefile:146: all] Error 2
+[14.190s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

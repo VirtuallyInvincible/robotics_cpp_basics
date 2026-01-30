@@ -1,0 +1,9 @@
+[ 33%] Built target robot_interface
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:26:28:[m[K [01;31m[Kerror: [m[K'[01m[Kconstexpr[m[K' needed for in-class initialization of static data member '[01m[Kstd::atomic<bool> RobotControl::hasUserInput[m[K' of non-integral type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   26 |   static std::atomic<bool> [01;31m[KhasUserInput[m[K{false};
+      |                            [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

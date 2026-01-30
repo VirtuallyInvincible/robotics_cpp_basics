@@ -1,0 +1,10 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:329:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[K/[m[K' token
+  329 |     * [01;31m[K/[m[K
+      |       [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:348:3:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[K}[m[K' token
+  348 |   [01;31m[K}[m[K catch (...) {
+      |   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

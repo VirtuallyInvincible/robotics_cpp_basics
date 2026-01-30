@@ -1,0 +1,43 @@
+[0.191s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[4.717s] [ 11%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_interface_class.cpp.o[0m
+[4.718s] [ 22%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_interface_class.cpp.o[0m
+[4.719s] [ 33%] [32mBuilding CXX object CMakeFiles/robot_interface.dir/src/robot_interface_class.cpp.o[0m
+[4.720s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[4.722s] [ 55%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[18.172s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:301:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before '[01m[K[[m[K' token
+[18.173s]   301 |   double[01;31m[K[[m[K] _get_front_laser_scans() {
+[18.173s]       |         [01;31m[K^[m[K
+[18.173s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:317:33:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Klaser_scans[m[K'
+[18.173s]   317 |   double _get_min_scan(double[] [01;31m[Klaser_scans[m[K) {
+[18.173s]       |                                 [01;31m[K^~~~~~~~~~~[m[K
+[18.287s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[18.288s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:296:36:[m[K [01;31m[Kerror: [m[K'[01m[K_get_front_laser_scans[m[K' was not declared in this scope; did you mean '[01m[Kfront_laser_scans[m[K'?
+[18.288s]   296 |     double front_laser_scans[90] = [01;31m[K_get_front_laser_scans[m[K();
+[18.288s]       |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.288s]       |                                    [32m[Kfront_laser_scans[m[K
+[18.294s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::_get_min_scan(double*)[m[K':
+[18.294s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:319:10:[m[K [01;31m[Kerror: [m[K'[01m[Kj[m[K' was not declared in this scope; did you mean '[01m[Kjn[m[K'?
+[18.294s]   319 |     for ([01;31m[Kj[m[K = 0; j < 90; j++) {
+[18.294s]       |          [01;31m[K^[m[K
+[18.294s]       |          [32m[Kjn[m[K
+[18.370s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:320:22:[m[K [01;31m[Kerror: [m[K'[01m[Kfront_laser_scans[m[K' was not declared in this scope
+[18.370s]   320 |       if (std::isinf([01;31m[Kfront_laser_scans[m[K[j] == false) &&
+[18.370s]       |                      [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[18.376s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double)[m[K':
+[18.376s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:335:10:[m[K [01;31m[Kerror: [m[K'[01m[Kj[m[K' was not declared in this scope; did you mean '[01m[Kjn[m[K'?
+[18.376s]   335 |     for ([01;31m[Kj[m[K = 0; j < 90; j++) {
+[18.376s]       |          [01;31m[K^[m[K
+[18.376s]       |          [32m[Kjn[m[K
+[18.391s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:336:22:[m[K [01;31m[Kerror: [m[K'[01m[Kfront_laser_scans[m[K' was not declared in this scope
+[18.391s]   336 |       if (std::isinf([01;31m[Kfront_laser_scans[m[K[j] == false)) {
+[18.391s]       |                      [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[20.360s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[20.360s] gmake[2]: *** Waiting for unfinished jobs....
+[114.983s] gmake[2]: *** [CMakeFiles/robot_interface.dir/build.make:76: CMakeFiles/robot_interface.dir/src/robot_interface_class.cpp.o] Interrupt
+[114.990s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:76: CMakeFiles/robot_control_classed.dir/src/robot_interface_class.cpp.o] Interrupt
+[114.999s] gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:76: CMakeFiles/robot_control_noclass.dir/src/robot_interface_class.cpp.o] Interrupt
+[115.002s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_interface.dir/all] Interrupt
+[115.002s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Interrupt
+[115.002s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Interrupt
+[115.002s] gmake: *** [Makefile:146: all] Interrupt
+[115.003s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

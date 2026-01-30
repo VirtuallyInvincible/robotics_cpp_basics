@@ -1,0 +1,9 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:24:19:[m[K [01;31m[Kerror: [m[K'[01m[KRobotControl[m[K' has not been declared
+   24 | std::atomic<bool> [01;31m[KRobotControl[m[K::hasUserInput{false};
+      |                   [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:25:13:[m[K [01;31m[Kerror: [m[K'[01m[KRobotControl[m[K' has not been declared
+   25 | std::string [01;31m[KRobotControl[m[K::userInput;
+      |             [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

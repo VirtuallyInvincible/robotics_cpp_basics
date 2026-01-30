@@ -1,0 +1,4 @@
+gmake[2]: *** Deleting file 'robot_control_noclass'
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:199: robot_control_noclass] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

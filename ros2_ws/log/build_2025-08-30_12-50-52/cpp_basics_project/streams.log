@@ -1,0 +1,15 @@
+[0.042s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.157s] [ 33%] Built target robot_interface
+[0.181s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.224s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[4.000s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[4.001s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:518:19:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function '[01m[Kvoid RobotControl::inputThread()[m[K'
+[4.001s]   518 |     std::thread t([01;31m[KinputThread[m[K);
+[4.001s]       |                   [01;31m[K^~~~~~~~~~~[m[K
+[4.001s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:29:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.001s]    29 |   void [01;36m[KinputThread[m[K() {
+[4.001s]       |        [01;36m[K^~~~~~~~~~~[m[K
+[4.792s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.792s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.792s] gmake: *** [Makefile:146: all] Error 2
+[4.794s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

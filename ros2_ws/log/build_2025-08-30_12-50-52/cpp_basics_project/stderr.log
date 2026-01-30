@@ -1,0 +1,10 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:518:19:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function '[01m[Kvoid RobotControl::inputThread()[m[K'
+  518 |     std::thread t([01;31m[KinputThread[m[K);
+      |                   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:29:8:[m[K [01;36m[Knote: [m[Kdeclared here
+   29 |   void [01;36m[KinputThread[m[K() {
+      |        [01;36m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

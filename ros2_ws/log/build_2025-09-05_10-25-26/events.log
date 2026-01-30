@@ -1,0 +1,853 @@
+[0.000000] (-) TimerEvent: {}
+[0.000409] (cpp_basics_project) JobQueued: {'identifier': 'cpp_basics_project', 'dependencies': OrderedDict()}
+[0.000796] (cpp_basics_project) JobStarted: {'identifier': 'cpp_basics_project'}
+[0.099728] (-) TimerEvent: {}
+[0.105921] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'cmake'}
+[0.110266] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'build'}
+[0.111335] (cpp_basics_project) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/cpp_basics_project', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/cpp_basics_project', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://3_xterm:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '3_xterm'), ('PWD', '/home/user/ros2_ws/build/cpp_basics_project'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/home/user/ros2_ws/install/cpp_basics_project:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/user/ros2_ws/install/cpp_basics_project:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/stereo_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_srvs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/shape_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/nav_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/actionlib_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/statistics_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/composition_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '3_xterm'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://3_xterm:11311'), ('ROS_HOSTNAME', '3_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/visualization_msgs/lib:/home/simulations/ros2_sims_ws/install/test_msgs/lib:/home/simulations/ros2_sims_ws/install/example_interfaces/lib:/home/simulations/ros2_sims_ws/install/action_msgs/lib:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/lib:/home/simulations/ros2_sims_ws/install/trajectory_msgs/lib:/home/simulations/ros2_sims_ws/install/stereo_msgs/lib:/home/simulations/ros2_sims_ws/install/std_srvs/lib:/home/simulations/ros2_sims_ws/install/shape_msgs/lib:/home/simulations/ros2_sims_ws/install/sensor_msgs/lib:/home/simulations/ros2_sims_ws/install/nav_msgs/lib:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/lib:/home/simulations/ros2_sims_ws/install/geometry_msgs/lib:/home/simulations/ros2_sims_ws/install/actionlib_msgs/lib:/home/simulations/ros2_sims_ws/install/std_msgs/lib:/home/simulations/ros2_sims_ws/install/statistics_msgs/lib:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/lib:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/lib:/home/simulations/ros2_sims_ws/install/composition_interfaces/lib:/home/simulations/ros2_sims_ws/install/rcl_interfaces/lib:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/lib:/home/simulations/ros2_sims_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '918267'), ('SLOT_PREFIX', '6194258b-85a1-4c1f-9876-468d184099c7'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25531'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20003'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.199911] (-) TimerEvent: {}
+[0.300307] (-) TimerEvent: {}
+[0.400708] (-) TimerEvent: {}
+[0.501077] (-) TimerEvent: {}
+[0.602266] (-) TimerEvent: {}
+[0.607203] (cpp_basics_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target robot_control_classed\x1b[0m\n'}
+[0.702388] (-) TimerEvent: {}
+[0.705034] (cpp_basics_project) StdoutLine: {'line': b'[ 33%] Built target robot_interface\n'}
+[0.718297] (cpp_basics_project) StdoutLine: {'line': b'[ 66%] Built target robot_control_noclass\n'}
+[0.802441] (cpp_basics_project) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o\x1b[0m\n'}
+[0.802689] (-) TimerEvent: {}
+[0.903876] (-) TimerEvent: {}
+[1.004781] (-) TimerEvent: {}
+[1.105176] (-) TimerEvent: {}
+[1.205899] (-) TimerEvent: {}
+[1.306320] (-) TimerEvent: {}
+[1.407168] (-) TimerEvent: {}
+[1.507533] (-) TimerEvent: {}
+[1.607871] (-) TimerEvent: {}
+[1.708249] (-) TimerEvent: {}
+[1.808620] (-) TimerEvent: {}
+[1.909219] (-) TimerEvent: {}
+[2.009572] (-) TimerEvent: {}
+[2.110918] (-) TimerEvent: {}
+[2.212296] (-) TimerEvent: {}
+[2.312663] (-) TimerEvent: {}
+[2.413022] (-) TimerEvent: {}
+[2.513939] (-) TimerEvent: {}
+[2.614335] (-) TimerEvent: {}
+[2.714880] (-) TimerEvent: {}
+[2.815303] (-) TimerEvent: {}
+[2.915691] (-) TimerEvent: {}
+[3.016155] (-) TimerEvent: {}
+[3.117819] (-) TimerEvent: {}
+[3.218204] (-) TimerEvent: {}
+[3.319018] (-) TimerEvent: {}
+[3.420178] (-) TimerEvent: {}
+[3.520584] (-) TimerEvent: {}
+[3.620932] (-) TimerEvent: {}
+[3.724664] (-) TimerEvent: {}
+[3.896189] (-) TimerEvent: {}
+[3.996571] (-) TimerEvent: {}
+[4.096954] (-) TimerEvent: {}
+[4.198483] (-) TimerEvent: {}
+[4.298920] (-) TimerEvent: {}
+[4.399300] (-) TimerEvent: {}
+[4.499618] (-) TimerEvent: {}
+[4.599969] (-) TimerEvent: {}
+[4.700521] (-) TimerEvent: {}
+[4.800918] (-) TimerEvent: {}
+[4.901597] (-) TimerEvent: {}
+[5.002003] (-) TimerEvent: {}
+[5.102335] (-) TimerEvent: {}
+[5.202670] (-) TimerEvent: {}
+[5.303055] (-) TimerEvent: {}
+[5.403468] (-) TimerEvent: {}
+[5.503927] (-) TimerEvent: {}
+[5.604632] (-) TimerEvent: {}
+[5.705557] (-) TimerEvent: {}
+[5.805997] (-) TimerEvent: {}
+[5.906416] (-) TimerEvent: {}
+[6.006833] (-) TimerEvent: {}
+[6.107240] (-) TimerEvent: {}
+[6.207819] (-) TimerEvent: {}
+[6.308950] (-) TimerEvent: {}
+[6.409383] (-) TimerEvent: {}
+[6.510107] (-) TimerEvent: {}
+[6.610449] (-) TimerEvent: {}
+[6.710867] (-) TimerEvent: {}
+[6.812162] (-) TimerEvent: {}
+[6.912527] (-) TimerEvent: {}
+[7.012941] (-) TimerEvent: {}
+[7.113350] (-) TimerEvent: {}
+[7.213756] (-) TimerEvent: {}
+[7.314701] (-) TimerEvent: {}
+[7.415121] (-) TimerEvent: {}
+[7.515531] (-) TimerEvent: {}
+[7.616212] (-) TimerEvent: {}
+[7.717155] (-) TimerEvent: {}
+[7.817712] (-) TimerEvent: {}
+[7.918065] (-) TimerEvent: {}
+[8.018655] (-) TimerEvent: {}
+[8.119025] (-) TimerEvent: {}
+[8.219404] (-) TimerEvent: {}
+[8.319814] (-) TimerEvent: {}
+[8.420133] (-) TimerEvent: {}
+[8.520460] (-) TimerEvent: {}
+[8.620830] (-) TimerEvent: {}
+[8.721181] (-) TimerEvent: {}
+[8.822172] (-) TimerEvent: {}
+[8.922541] (-) TimerEvent: {}
+[9.022989] (-) TimerEvent: {}
+[9.123462] (-) TimerEvent: {}
+[9.223872] (-) TimerEvent: {}
+[9.324933] (-) TimerEvent: {}
+[9.425271] (-) TimerEvent: {}
+[9.525616] (-) TimerEvent: {}
+[9.696167] (-) TimerEvent: {}
+[9.796522] (-) TimerEvent: {}
+[9.897324] (-) TimerEvent: {}
+[9.997700] (-) TimerEvent: {}
+[10.098743] (-) TimerEvent: {}
+[10.200154] (-) TimerEvent: {}
+[10.300535] (-) TimerEvent: {}
+[10.400850] (-) TimerEvent: {}
+[10.501240] (-) TimerEvent: {}
+[10.597328] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:\x1b[m\x1b[K In member function '\x1b[01m\x1b[Kvoid RobotControl::inputThread()\x1b[m\x1b[K':\n"}
+[10.597927] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno match for '\x1b[01m\x1b[Koperator==\x1b[m\x1b[K' (operand types are '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K')\n"}
+[10.600769] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (\x1b[32m\x1b[KuserInput\x1b[m\x1b[K \x1b[01;31m\x1b[K==\x1b[m\x1b[K \x1b[34m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.600913] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[32m\x1b[K~~~~~~~~~\x1b[m\x1b[K \x1b[01;31m\x1b[K^~\x1b[m\x1b[K \x1b[34m\x1b[K~~~\x1b[m\x1b[K\n'}
+[10.601044] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[32m\x1b[K|\x1b[m\x1b[K            \x1b[34m\x1b[K|\x1b[m\x1b[K\n'}
+[10.601152] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[32m\x1b[K|\x1b[m\x1b[K            \x1b[34m\x1b[Kchar\x1b[m\x1b[K\n'}
+[10.601251] (-) TimerEvent: {}
+[10.601401] (cpp_basics_project) StderrLine: {'line': b'      |           \x1b[32m\x1b[Kstd::string {aka std::__cxx11::basic_string<char>}\x1b[m\x1b[K\n'}
+[10.601517] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.601622] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.601895] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.602002] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.602268] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.602560] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.602992] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.603124] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1155:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR, class _Container> bool __gnu_cxx::operator==(const __gnu_cxx::__normal_iterator<_IteratorL, _Container>&, const __gnu_cxx::__normal_iterator<_IteratorR, _Container>&)\x1b[m\x1b[K'\n"}
+[10.603235] (cpp_basics_project) StderrLine: {'line': b' 1155 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const __normal_iterator<_IteratorL, _Container>& __lhs,\n'}
+[10.603339] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.603439] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1155:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.603541] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst __gnu_cxx::__normal_iterator<_IteratorL, _Container>\x1b[m\x1b[K'\n"}
+[10.603650] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.603750] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.603852] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.603952] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.604070] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.604188] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.604290] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.604391] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.604492] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.604633] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1163:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Iterator, class _Container> bool __gnu_cxx::operator==(const __gnu_cxx::__normal_iterator<_Iterator, _Container>&, const __gnu_cxx::__normal_iterator<_Iterator, _Container>&)\x1b[m\x1b[K'\n"}
+[10.604767] (cpp_basics_project) StderrLine: {'line': b' 1163 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const __normal_iterator<_Iterator, _Container>& __lhs,\n'}
+[10.604871] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.604970] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1163:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.605107] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst __gnu_cxx::__normal_iterator<_Iterator, _Container>\x1b[m\x1b[K'\n"}
+[10.605224] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.605333] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.605434] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33\x1b[m\x1b[K,\n'}
+[10.605533] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:46\x1b[m\x1b[K,\n'}
+[10.605635] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:41\x1b[m\x1b[K,\n'}
+[10.605739] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.605839] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.605939] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.606038] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.606193] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.606296] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.606396] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/ext/new_allocator.h:183:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Up> bool __gnu_cxx::operator==(const __gnu_cxx::new_allocator<char>&, const __gnu_cxx::new_allocator<_Tp>&)\x1b[m\x1b[K'\n"}
+[10.606498] (cpp_basics_project) StderrLine: {'line': b'  183 |         \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const new_allocator&, const new_allocator<_Up>&)\n'}
+[10.606603] (cpp_basics_project) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.606703] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/ext/new_allocator.h:183:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.606804] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst __gnu_cxx::new_allocator<_Tp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.606907] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.607101] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.607378] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/utility:70\x1b[m\x1b[K,\n'}
+[10.608038] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:38\x1b[m\x1b[K,\n'}
+[10.608253] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.608716] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.608803] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.608876] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.609026] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:466:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _T1, class _T2> constexpr bool std::operator==(const std::pair<_T1, _T2>&, const std::pair<_T1, _T2>&)\x1b[m\x1b[K'\n"}
+[10.609155] (cpp_basics_project) StderrLine: {'line': b'  466 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const pair<_T1, _T2>& __x, const pair<_T1, _T2>& __y)\n'}
+[10.609528] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.609892] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:466:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.610344] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::pair<_T1, _T2>\x1b[m\x1b[K'\n"}
+[10.610947] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.611355] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.611485] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.611651] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.611772] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.611880] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.611989] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.612138] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.612266] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.612379] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:420:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Iterator> constexpr bool std::operator==(const std::reverse_iterator<_Iterator>&, const std::reverse_iterator<_Iterator>&)\x1b[m\x1b[K'\n"}
+[10.612495] (cpp_basics_project) StderrLine: {'line': b'  420 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const reverse_iterator<_Iterator>& __x,\n'}
+[10.612610] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.612725] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:420:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.612850] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::reverse_iterator<_Iterator>\x1b[m\x1b[K'\n"}
+[10.612982] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.613098] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.613212] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.613517] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.613679] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.613790] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.613894] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.614002] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.614112] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.614221] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:459:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR> constexpr bool std::operator==(const std::reverse_iterator<_Iterator>&, const std::reverse_iterator<_IteratorR>&)\x1b[m\x1b[K'\n"}
+[10.614337] (cpp_basics_project) StderrLine: {'line': b'  459 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const reverse_iterator<_IteratorL>& __x,\n'}
+[10.614451] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.614567] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:459:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.614681] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::reverse_iterator<_Iterator>\x1b[m\x1b[K'\n"}
+[10.614822] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.614955] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.615072] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.615187] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.615302] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.615413] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.615525] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.615641] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.615754] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.615870] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1585:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR> constexpr bool std::operator==(const std::move_iterator<_IteratorL>&, const std::move_iterator<_IteratorR>&)\x1b[m\x1b[K'\n"}
+[10.616599] (cpp_basics_project) StderrLine: {'line': b' 1585 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const move_iterator<_IteratorL>& __x,\n'}
+[10.616727] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.616840] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1585:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.616952] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::move_iterator<_IteratorL>\x1b[m\x1b[K'\n"}
+[10.617071] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.617181] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.617292] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[10.617404] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/array:40\x1b[m\x1b[K,\n'}
+[10.617519] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.617635] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.617746] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.617860] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.617970] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.618080] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1648:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Iterator> constexpr bool std::operator==(const std::move_iterator<_IteratorL>&, const std::move_iterator<_IteratorL>&)\x1b[m\x1b[K'\n"}
+[10.618209] (cpp_basics_project) StderrLine: {'line': b' 1648 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const move_iterator<_Iterator>& __x,\n'}
+[10.618321] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.618431] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1648:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.618553] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::move_iterator<_IteratorL>\x1b[m\x1b[K'\n"}
+[10.618681] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.618792] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.618902] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[10.619026] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.619137] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.619246] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.619354] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.619464] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/array:276:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, long unsigned int _Nm> bool std::operator==(const std::array<_Tp, _Nm>&, const std::array<_Tp, _Nm>&)\x1b[m\x1b[K'\n"}
+[10.619580] (cpp_basics_project) StderrLine: {'line': b'  276 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const array<_Tp, _Nm>& __one, const array<_Tp, _Nm>& __two)\n'}
+[10.619691] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.619796] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/array:276:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.619905] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::array<_Tp, _Nm>\x1b[m\x1b[K'\n"}
+[10.620044] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.620198] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.620314] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/mutex:38\x1b[m\x1b[K,\n'}
+[10.620430] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.620544] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.620659] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.620778] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/tuple:1524:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class ... _TElements, class ... _UElements> constexpr bool std::operator==(const std::tuple<_Tps ...>&, const std::tuple<_UTypes ...>&)\x1b[m\x1b[K'\n"}
+[10.620908] (cpp_basics_project) StderrLine: {'line': b' 1524 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const tuple<_TElements...>& __t,\n'}
+[10.621023] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.621132] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/tuple:1524:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.621249] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::tuple<_Tps ...>\x1b[m\x1b[K'\n"}
+[10.621351] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.621470] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.621584] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iosfwd:40\x1b[m\x1b[K,\n'}
+[10.621688] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:40\x1b[m\x1b[K,\n'}
+[10.621803] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.621911] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.622040] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.622155] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.622270] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/postypes.h:222:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _StateT> bool std::operator==(const std::fpos<_StateT>&, const std::fpos<_StateT>&)\x1b[m\x1b[K'\n"}
+[10.622386] (cpp_basics_project) StderrLine: {'line': b'  222 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const fpos<_StateT>& __lhs, const fpos<_StateT>& __rhs)\n'}
+[10.622499] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.622614] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/postypes.h:222:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.622733] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::fpos<_StateT>\x1b[m\x1b[K'\n"}
+[10.622861] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.622984] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.623098] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:41\x1b[m\x1b[K,\n'}
+[10.623212] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.623331] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.623460] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.623525] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.623574] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.623623] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.623672] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:218:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _T1, class _T2> bool std::operator==(const std::allocator<_CharT>&, const std::allocator<_T2>&)\x1b[m\x1b[K'\n"}
+[10.623722] (cpp_basics_project) StderrLine: {'line': b'  218 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const allocator<_T1>&, const allocator<_T2>&)\n'}
+[10.623770] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.623817] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:218:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.623865] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::allocator<_CharT>\x1b[m\x1b[K'\n"}
+[10.623915] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.624011] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.624141] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[10.624256] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.624367] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.624490] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.624602] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.624717] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.624824] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.624950] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.625068] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/string_view:535:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator==(std::basic_string_view<_CharT, _Traits>, std::basic_string_view<_CharT, _Traits>)\x1b[m\x1b[K'\n"}
+[10.625166] (cpp_basics_project) StderrLine: {'line': b'  535 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(basic_string_view<_CharT, _Traits> __x,\n'}
+[10.625258] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.625359] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:535:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.625457] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K' is not derived from '\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K'\n"}
+[10.625575] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.625677] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.625778] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[10.625884] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.625989] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.626097] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.626206] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.626311] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.626412] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.626505] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.626606] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/string_view:541:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator==(std::basic_string_view<_CharT, _Traits>, std::__type_identity_t<std::basic_string_view<_CharT, _Traits> >)\x1b[m\x1b[K'\n"}
+[10.626715] (cpp_basics_project) StderrLine: {'line': b'  541 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(basic_string_view<_CharT, _Traits> __x,\n'}
+[10.626813] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.626925] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:541:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.627040] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K' is not derived from '\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K'\n"}
+[10.627153] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.627263] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.627371] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[10.627480] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.627591] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.627698] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.627801] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.627905] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.628011] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.696329] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.696627] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/string_view:564:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator==(std::__type_identity_t<std::basic_string_view<_CharT, _Traits> >, std::basic_string_view<_CharT, _Traits>)\x1b[m\x1b[K'\n"}
+[10.696780] (cpp_basics_project) StderrLine: {'line': b'  564 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(__type_identity_t<basic_string_view<_CharT, _Traits>> __x,\n'}
+[10.696898] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.697007] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:564:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.697124] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.697236] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.697351] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.697461] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.697578] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.697697] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.697804] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.697926] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.698038] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.698154] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.698480] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6226:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator==(const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.698562] (cpp_basics_project) StderrLine: {'line': b' 6226 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,\n'}
+[10.698635] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.698700] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6226:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.698764] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Allocator>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.698830] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.698923] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.699023] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.699119] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.699223] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.699318] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.699423] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.699520] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.699633] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.699734] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6234:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT> typename __gnu_cxx::__enable_if<std::__is_char<_Tp>::__value, bool>::__type std::operator==(const std::__cxx11::basic_string<_CharT>&, const std::__cxx11::basic_string<_CharT>&)\x1b[m\x1b[K'\n"}
+[10.699852] (cpp_basics_project) StderrLine: {'line': b' 6234 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const basic_string<_CharT>& __lhs,\n'}
+[10.699953] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.700083] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6234:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.700201] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::__cxx11::basic_string<_CharT>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.700296] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.700389] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.700494] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.700608] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.700727] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.700832] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.700960] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.701068] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.701183] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.701281] (-) TimerEvent: {}
+[10.701420] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6248:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator==(const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&, const _CharT*)\x1b[m\x1b[K'\n"}
+[10.701559] (cpp_basics_project) StderrLine: {'line': b' 6248 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,\n'}
+[10.701689] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.701804] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6248:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.701921] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst _CharT*\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.702038] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.702147] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.702258] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[10.702365] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.702473] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.702628] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.702742] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.702853] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.702968] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.703083] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6289:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator==(const _CharT*, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.703192] (cpp_basics_project) StderrLine: {'line': b' 6289 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const _CharT* __lhs,\n'}
+[10.703317] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.703433] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6289:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.703554] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst _CharT*\x1b[m\x1b[K' and '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'\n"}
+[10.703671] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.703781] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.703924] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:59\x1b[m\x1b[K,\n'}
+[10.704040] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.704178] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.704294] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.704410] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.704530] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.704637] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:753:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp, class _Up, class _Ep> bool std::operator==(const std::unique_ptr<_Tp, _Dp>&, const std::unique_ptr<_Up, _Ep>&)\x1b[m\x1b[K'\n"}
+[10.704754] (cpp_basics_project) StderrLine: {'line': b'  753 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unique_ptr<_Tp, _Dp>& __x,\n'}
+[10.704869] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.704974] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:753:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.705103] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K'\n"}
+[10.705282] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.705393] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.705507] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:59\x1b[m\x1b[K,\n'}
+[10.705615] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.705735] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.705842] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.706382] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.706504] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.706614] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:760:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp> bool std::operator==(const std::unique_ptr<_Tp, _Dp>&, std::nullptr_t)\x1b[m\x1b[K'\n"}
+[10.706719] (cpp_basics_project) StderrLine: {'line': b'  760 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unique_ptr<_Tp, _Dp>& __x, nullptr_t) noexcept\n'}
+[10.706820] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.706930] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:760:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.707034] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K'\n"}
+[10.707139] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.707415] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.707526] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:59\x1b[m\x1b[K,\n'}
+[10.707627] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.707727] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.707825] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.707922] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.708020] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.708151] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:767:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp> bool std::operator==(std::nullptr_t, const std::unique_ptr<_Tp, _Dp>&)\x1b[m\x1b[K'\n"}
+[10.708257] (cpp_basics_project) StderrLine: {'line': b'  767 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(nullptr_t, const unique_ptr<_Tp, _Dp>& __x) noexcept\n'}
+[10.708356] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.708455] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:767:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.708554] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.708654] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.708752] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.708854] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.708954] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.709052] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.709149] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.709247] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.709346] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1410:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp1, class _Tp2, __gnu_cxx::_Lock_policy _Lp> bool std::operator==(const std::__shared_ptr<_Tp1, _Lp>&, const std::__shared_ptr<_Tp2, _Lp>&)\x1b[m\x1b[K'\n"}
+[10.709455] (cpp_basics_project) StderrLine: {'line': b' 1410 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const __shared_ptr<_Tp1, _Lp>& __a,\n'}
+[10.709556] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.709657] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1410:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.709765] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp1, _Lp>\x1b[m\x1b[K'\n"}
+[10.710069] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.710179] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.710280] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.710380] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.710479] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.710578] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.710677] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.710776] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1416:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, __gnu_cxx::_Lock_policy _Lp> bool std::operator==(const std::__shared_ptr<_Tp, _Lp>&, std::nullptr_t)\x1b[m\x1b[K'\n"}
+[10.710882] (cpp_basics_project) StderrLine: {'line': b' 1416 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const __shared_ptr<_Tp, _Lp>& __a, nullptr_t) noexcept\n'}
+[10.711001] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.711105] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1416:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.711207] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp, _Lp>\x1b[m\x1b[K'\n"}
+[10.711311] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.711411] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.711510] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[10.711609] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.711710] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.711809] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.711913] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.712012] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1436:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, __gnu_cxx::_Lock_policy _Lp> bool std::operator==(std::nullptr_t, const std::__shared_ptr<_Tp, _Lp>&)\x1b[m\x1b[K'\n"}
+[10.712146] (cpp_basics_project) StderrLine: {'line': b' 1436 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(nullptr_t, const __shared_ptr<_Tp, _Lp>& __a) noexcept\n'}
+[10.712255] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.712353] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1436:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.712452] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp, _Lp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.712557] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.712657] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.712756] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.712857] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.712958] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.713057] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.713205] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:437:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> bool std::operator==(const std::shared_ptr<_Tp>&, const std::shared_ptr<_Tp>&)\x1b[m\x1b[K'\n"}
+[10.713313] (cpp_basics_project) StderrLine: {'line': b'  437 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const shared_ptr<_Tp>& __a, const shared_ptr<_Up>& __b) noexcept\n'}
+[10.713431] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.713537] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:437:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.713646] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K'\n"}
+[10.713757] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.713859] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.713962] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.714061] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.714161] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.714259] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.714396] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:443:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp> bool std::operator==(const std::shared_ptr<_Tp>&, std::nullptr_t)\x1b[m\x1b[K'\n"}
+[10.714522] (cpp_basics_project) StderrLine: {'line': b'  443 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const shared_ptr<_Tp>& __a, nullptr_t) noexcept\n'}
+[10.714779] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.714890] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:443:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.715011] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K'\n"}
+[10.715126] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.715229] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.715336] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/condition_variable:43\x1b[m\x1b[K,\n'}
+[10.715440] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:39\x1b[m\x1b[K,\n'}
+[10.722753] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.722887] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.722997] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:464:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp> bool std::operator==(std::nullptr_t, const std::shared_ptr<_Tp>&)\x1b[m\x1b[K'\n"}
+[10.723124] (cpp_basics_project) StderrLine: {'line': b'  464 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(nullptr_t, const shared_ptr<_Tp>& __a) noexcept\n'}
+[10.723229] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.723333] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:464:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.723437] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.723541] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.723647] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.723747] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/future:47\x1b[m\x1b[K,\n'}
+[10.723851] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.723951] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.724084] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:718:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Res, class ... _Args> bool std::operator==(const std::function<_Res(_ArgTypes ...)>&, std::nullptr_t)\x1b[m\x1b[K'\n"}
+[10.724192] (cpp_basics_project) StderrLine: {'line': b'  718 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const function<_Res(_Args...)>& __f, nullptr_t) noexcept\n'}
+[10.724296] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.724413] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:718:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.724516] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::function<_Res(_ArgTypes ...)>\x1b[m\x1b[K'\n"}
+[10.724633] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.724734] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.724838] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/future:47\x1b[m\x1b[K,\n'}
+[10.724937] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.725041] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.725137] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:725:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Res, class ... _Args> bool std::operator==(std::nullptr_t, const std::function<_Res(_ArgTypes ...)>&)\x1b[m\x1b[K'\n"}
+[10.725245] (cpp_basics_project) StderrLine: {'line': b'  725 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(nullptr_t, const function<_Res(_Args...)>& __f) noexcept\n'}
+[10.725346] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.725441] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:725:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.725535] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::function<_Res(_ArgTypes ...)>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.725631] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.725726] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.725819] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/set:61\x1b[m\x1b[K,\n'}
+[10.725907] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:21\x1b[m\x1b[K,\n'}
+[10.726002] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.726097] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.726191] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_set.h:985:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key, class _Compare, class _Alloc> bool std::operator==(const std::set<_Key, _Compare, _Allocator>&, const std::set<_Key, _Compare, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.726287] (cpp_basics_project) StderrLine: {'line': b'  985 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const set<_Key, _Compare, _Alloc>& __x,\n'}
+[10.726381] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.726474] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_set.h:985:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.726573] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::set<_Key, _Compare, _Allocator>\x1b[m\x1b[K'\n"}
+[10.726688] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.726764] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.726858] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/set:62\x1b[m\x1b[K,\n'}
+[10.726958] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:21\x1b[m\x1b[K,\n'}
+[10.727053] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.727146] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.727239] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multiset.h:971:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key, class _Compare, class _Alloc> bool std::operator==(const std::multiset<_Key, _Compare, _Allocator>&, const std::multiset<_Key, _Compare, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.727337] (cpp_basics_project) StderrLine: {'line': b'  971 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const multiset<_Key, _Compare, _Alloc>& __x,\n'}
+[10.796818] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.796976] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multiset.h:971:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.797261] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::multiset<_Key, _Compare, _Allocator>\x1b[m\x1b[K'\n"}
+[10.797380] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.797496] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.797597] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_map:47\x1b[m\x1b[K,\n'}
+[10.797703] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:23\x1b[m\x1b[K,\n'}
+[10.797803] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.797906] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.798006] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2134:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key1, class _Tp1, class _Hash1, class _Pred1, class _Alloc1> bool std::operator==(const std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K'\n"}
+[10.798122] (cpp_basics_project) StderrLine: {'line': b' 2134 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>& __x,\n'}
+[10.798221] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.798323] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2134:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.798425] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K'\n"}
+[10.798530] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.798628] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.798726] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_map:47\x1b[m\x1b[K,\n'}
+[10.798824] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:23\x1b[m\x1b[K,\n'}
+[10.798936] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.799209] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.799311] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2148:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key1, class _Tp1, class _Hash1, class _Pred1, class _Alloc1> bool std::operator==(const std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K'\n"}
+[10.799414] (cpp_basics_project) StderrLine: {'line': b' 2148 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unordered_multimap<_Key, _Tp, _Hash, _Pred, _Alloc>& __x,\n'}
+[10.799514] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.799690] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2148:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.799797] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K'\n"}
+[10.799900] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.799998] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.800212] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/vector:67\x1b[m\x1b[K,\n'}
+[10.800317] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/functional:62\x1b[m\x1b[K,\n'}
+[10.800416] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13\x1b[m\x1b[K,\n'}
+[10.800516] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/algorithm:74\x1b[m\x1b[K,\n'}
+[10.800623] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18\x1b[m\x1b[K,\n'}
+[10.800721] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.800821] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.800922] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.801021] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1892:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Alloc> bool std::operator==(const std::vector<_Tp, _Alloc>&, const std::vector<_Tp, _Alloc>&)\x1b[m\x1b[K'\n"}
+[10.801134] (cpp_basics_project) StderrLine: {'line': b' 1892 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const vector<_Tp, _Alloc>& __x, const vector<_Tp, _Alloc>& __y)\n'}
+[10.801233] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.801329] (-) TimerEvent: {}
+[10.801468] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1892:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.801582] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::vector<_Tp, _Alloc>\x1b[m\x1b[K'\n"}
+[10.801689] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.801792] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.801920] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_facets.h:48\x1b[m\x1b[K,\n'}
+[10.802027] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_ios.h:37\x1b[m\x1b[K,\n'}
+[10.802130] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:44\x1b[m\x1b[K,\n'}
+[10.802227] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[10.802326] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[10.802424] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22\x1b[m\x1b[K,\n'}
+[10.802530] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.802628] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.802774] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.802877] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/streambuf_iterator.h:226:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> bool std::operator==(const std::istreambuf_iterator<_CharT, _Traits>&, const std::istreambuf_iterator<_CharT, _Traits>&)\x1b[m\x1b[K'\n"}
+[10.802989] (cpp_basics_project) StderrLine: {'line': b'  226 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const istreambuf_iterator<_CharT, _Traits>& __a,\n'}
+[10.803095] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.803193] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/streambuf_iterator.h:226:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.803291] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::istreambuf_iterator<_CharT, _Traits>\x1b[m\x1b[K'\n"}
+[10.803395] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.804006] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.804124] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/list:63\x1b[m\x1b[K,\n'}
+[10.804217] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:23\x1b[m\x1b[K,\n'}
+[10.804312] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.804393] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.804486] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.804582] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_list.h:2030:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Alloc> bool std::operator==(const std::__cxx11::list<_Tp, _Alloc>&, const std::__cxx11::list<_Tp, _Alloc>&)\x1b[m\x1b[K'\n"}
+[10.804664] (cpp_basics_project) StderrLine: {'line': b' 2030 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const list<_Tp, _Alloc>& __x, const list<_Tp, _Alloc>& __y)\n'}
+[10.804759] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.804838] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_list.h:2030:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.804965] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::__cxx11::list<_Tp, _Alloc>\x1b[m\x1b[K'\n"}
+[10.805126] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.805292] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.805433] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/map:61\x1b[m\x1b[K,\n'}
+[10.805536] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24\x1b[m\x1b[K,\n'}
+[10.805642] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.805745] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.805846] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.805926] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_map.h:1463:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Compare, class _Alloc> bool std::operator==(const std::map<_Key, _Tp, _Compare, _Allocator>&, const std::map<_Key, _Tp, _Compare, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.806023] (cpp_basics_project) StderrLine: {'line': b' 1463 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const map<_Key, _Tp, _Compare, _Alloc>& __x,\n'}
+[10.806181] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.806307] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_map.h:1463:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.806405] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::map<_Key, _Tp, _Compare, _Allocator>\x1b[m\x1b[K'\n"}
+[10.806512] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.806619] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.806732] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/map:62\x1b[m\x1b[K,\n'}
+[10.806833] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24\x1b[m\x1b[K,\n'}
+[10.806943] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.807042] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.807149] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.807247] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multimap.h:1128:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Compare, class _Alloc> bool std::operator==(const std::multimap<_Key, _Tp, _Compare, _Allocator>&, const std::multimap<_Key, _Tp, _Compare, _Allocator>&)\x1b[m\x1b[K'\n"}
+[10.807346] (cpp_basics_project) StderrLine: {'line': b' 1128 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const multimap<_Key, _Tp, _Compare, _Alloc>& __x,\n'}
+[10.807435] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.807520] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multimap.h:1128:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.807616] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::multimap<_Key, _Tp, _Compare, _Allocator>\x1b[m\x1b[K'\n"}
+[10.807740] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.807862] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.807983] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_set:47\x1b[m\x1b[K,\n'}
+[10.808142] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:26\x1b[m\x1b[K,\n'}
+[10.808269] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34\x1b[m\x1b[K,\n'}
+[10.808395] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.808512] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.808637] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.808766] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1804:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Value1, class _Hash1, class _Pred1, class _Alloc1> bool std::operator==(const std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K'\n"}
+[10.808905] (cpp_basics_project) StderrLine: {'line': b' 1804 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unordered_set<_Value, _Hash, _Pred, _Alloc>& __x,\n'}
+[10.809018] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.809122] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1804:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.809231] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K'\n"}
+[10.809342] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.809447] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.809549] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_set:47\x1b[m\x1b[K,\n'}
+[10.809652] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:26\x1b[m\x1b[K,\n'}
+[10.809754] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34\x1b[m\x1b[K,\n'}
+[10.809857] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.809960] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.810063] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.810165] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1818:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Value1, class _Hash1, class _Pred1, class _Alloc1> bool std::operator==(const std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K'\n"}
+[10.810275] (cpp_basics_project) StderrLine: {'line': b' 1818 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const unordered_multiset<_Value, _Hash, _Pred, _Alloc>& __x,\n'}
+[10.810387] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.810489] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1818:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.810598] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K'\n"}
+[10.810709] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.810816] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.810953] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[10.811012] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.811062] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.811111] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.811165] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.811214] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.811263] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.811315] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.811365] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.811414] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.811467] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/optional:1045:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_eq_t<_Tp, _Up> std::operator==(const std::optional<_Tp>&, const std::optional<_Up>&)\x1b[m\x1b[K'\n"}
+[10.811551] (cpp_basics_project) StderrLine: {'line': b' 1045 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const optional<_Tp>& __lhs, const optional<_Up>& __rhs)\n'}
+[10.811631] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.811712] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1045:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.811816] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K'\n"}
+[10.811949] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.812087] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.812206] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[10.812319] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.812422] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.812529] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.812632] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.812736] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.812848] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.812955] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.813089] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.813197] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.813306] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/optional:1105:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp> constexpr bool std::operator==(const std::optional<_Tp>&, std::nullopt_t)\x1b[m\x1b[K'\n"}
+[10.813416] (cpp_basics_project) StderrLine: {'line': b' 1105 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const optional<_Tp>& __lhs, nullopt_t) noexcept\n'}
+[10.813527] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.813639] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1105:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.813803] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K'\n"}
+[10.813910] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.814000] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.814081] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[10.814162] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.814244] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.814329] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.814409] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.814512] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.814616] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.814716] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.814821] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.814898] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.815003] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/optional:1116:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp> constexpr bool std::operator==(std::nullopt_t, const std::optional<_Tp>&)\x1b[m\x1b[K'\n"}
+[10.815104] (cpp_basics_project) StderrLine: {'line': b' 1116 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(nullopt_t, const optional<_Tp>& __rhs) noexcept\n'}
+[10.815186] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.815267] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1116:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.815349] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.815439] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.815518] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.815600] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[10.815682] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.815763] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.815844] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.816229] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.816343] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.816472] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.816595] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.816707] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.816801] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.816907] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/optional:1173:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_eq_t<_Tp, _Up> std::operator==(const std::optional<_Tp>&, const _Up&)\x1b[m\x1b[K'\n"}
+[10.817028] (cpp_basics_project) StderrLine: {'line': b' 1173 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const optional<_Tp>& __lhs, const _Up& __rhs)\n'}
+[10.817154] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.817263] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1173:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.817369] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K'\n"}
+[10.817487] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.817591] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.817694] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[10.817817] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.817922] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.818026] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.818147] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.818274] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.818406] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.818547] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.818661] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.818765] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.818872] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/optional:1179:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_eq_t<_Up, _Tp> std::operator==(const _Up&, const std::optional<_Tp>&)\x1b[m\x1b[K'\n"}
+[10.818994] (cpp_basics_project) StderrLine: {'line': b' 1179 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const _Up& __lhs, const optional<_Tp>& __rhs)\n'}
+[10.819112] (cpp_basics_project) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.819232] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1179:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.819337] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types '\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K' and '\x1b[01m\x1b[Kchar\x1b[m\x1b[K'\n"}
+[10.819455] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.819567] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.819679] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:28\x1b[m\x1b[K,\n'}
+[10.819784] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.819887] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.819990] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.820115] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.820225] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.820330] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.820433] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.820535] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.820639] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.820742] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/variant:1232:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Ktemplate<class ... _Types> constexpr bool std::operator==(const std::variant<_Types ...>&, const std::variant<_Types ...>&)\x1b[m\x1b[K'\n"}
+[10.820847] (cpp_basics_project) StderrLine: {'line': b' 1232 |   \x1b[01;36m\x1b[K_VARIANT_RELATION_FUNCTION_TEMPLATE\x1b[m\x1b[K(==, equal)\n'}
+[10.820949] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.821052] (cpp_basics_project) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/variant:1232:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[10.821155] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:41:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} is not derived from '\x1b[01m\x1b[Kconst std::variant<_Types ...>\x1b[m\x1b[K'\n"}
+[10.821264] (cpp_basics_project) StderrLine: {'line': b"   41 |       if (userInput == \x1b[01;36m\x1b[K'q'\x1b[m\x1b[K) {\n"}
+[10.821367] (cpp_basics_project) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[10.821468] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:41\x1b[m\x1b[K,\n'}
+[10.821571] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[10.821674] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[10.821780] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.821878] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.821979] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.822089] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.822214] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:204:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(const std::allocator<char>&, const std::allocator<char>&)\x1b[m\x1b[K'\n"}
+[10.822322] (cpp_basics_project) StderrLine: {'line': b'  204 |       \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const allocator&, const allocator&) _GLIBCXX_NOTHROW\n'}
+[10.822425] (cpp_basics_project) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.822535] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:204:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kconst std::allocator<char>&\x1b[m\x1b[K'\n"}
+[10.822653] (cpp_basics_project) StderrLine: {'line': b'  204 |       operator==(\x1b[01;36m\x1b[Kconst allocator&\x1b[m\x1b[K, const allocator&) _GLIBCXX_NOTHROW\n'}
+[10.822762] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.822866] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[10.823001] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[10.823104] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.823209] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.823313] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:362:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(const std::error_code&, const std::error_code&)\x1b[m\x1b[K'\n"}
+[10.823415] (cpp_basics_project) StderrLine: {'line': b'  362 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const error_code& __lhs, const error_code& __rhs) noexcept\n'}
+[10.823521] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.823620] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:362:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kconst std::error_code&\x1b[m\x1b[K'\n"}
+[10.823724] (cpp_basics_project) StderrLine: {'line': b'  362 |   operator==(\x1b[01;36m\x1b[Kconst error_code& __lhs\x1b[m\x1b[K, const error_code& __rhs) noexcept\n'}
+[10.823828] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.823930] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:368:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(const std::error_code&, const std::error_condition&)\x1b[m\x1b[K'\n"}
+[10.824035] (cpp_basics_project) StderrLine: {'line': b'  368 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const error_code& __lhs, const error_condition& __rhs) noexcept\n'}
+[10.824166] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.824270] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:368:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kconst std::error_code&\x1b[m\x1b[K'\n"}
+[10.824384] (cpp_basics_project) StderrLine: {'line': b'  368 |   operator==(\x1b[01;36m\x1b[Kconst error_code& __lhs\x1b[m\x1b[K, const error_condition& __rhs) noexcept\n'}
+[10.824488] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.824611] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:376:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(const std::error_condition&, const std::error_condition&)\x1b[m\x1b[K'\n"}
+[10.824716] (cpp_basics_project) StderrLine: {'line': b'  376 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const error_condition& __lhs,\n'}
+[10.824864] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.824980] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:376:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kconst std::error_condition&\x1b[m\x1b[K'\n"}
+[10.825089] (cpp_basics_project) StderrLine: {'line': b'  376 |   operator==(\x1b[01;36m\x1b[Kconst error_condition& __lhs\x1b[m\x1b[K,\n'}
+[10.825190] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.825302] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:408:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(const std::error_condition&, const std::error_code&)\x1b[m\x1b[K'\n"}
+[10.825410] (cpp_basics_project) StderrLine: {'line': b'  408 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(const error_condition& __lhs, const error_code& __rhs) noexcept\n'}
+[10.825513] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.825616] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/system_error:408:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kconst std::error_condition&\x1b[m\x1b[K'\n"}
+[10.825722] (cpp_basics_project) StderrLine: {'line': b'  408 |   operator==(\x1b[01;36m\x1b[Kconst error_condition& __lhs\x1b[m\x1b[K, const error_code& __rhs) noexcept\n'}
+[10.825825] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.826640] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/future:48\x1b[m\x1b[K,\n'}
+[10.826776] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[10.826991] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.827101] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/std_thread.h:287:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kbool std::operator==(std::thread::id, std::thread::id)\x1b[m\x1b[K'\n"}
+[10.827211] (cpp_basics_project) StderrLine: {'line': b'  287 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(thread::id __x, thread::id __y) noexcept\n'}
+[10.827316] (cpp_basics_project) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.827427] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/bits/std_thread.h:287:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kstd::thread::id\x1b[m\x1b[K'\n"}
+[10.827541] (cpp_basics_project) StderrLine: {'line': b'  287 |   operator==(\x1b[01;36m\x1b[Kthread::id __x\x1b[m\x1b[K, thread::id __y) noexcept\n'}
+[10.827649] (cpp_basics_project) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[10.827753] (cpp_basics_project) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:28\x1b[m\x1b[K,\n'}
+[10.827857] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[10.827960] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[10.828087] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[10.828203] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[10.828306] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[10.828410] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[10.828594] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[10.828764] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[10.828874] (cpp_basics_project) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3\x1b[m\x1b[K:\n'}
+[10.828980] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/variant:1239:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: '\x1b[01m\x1b[Kconstexpr bool std::operator==(std::monostate, std::monostate)\x1b[m\x1b[K'\n"}
+[10.829085] (cpp_basics_project) StderrLine: {'line': b' 1239 |   constexpr bool \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K==(monostate, monostate) noexcept { return true; }\n'}
+[10.829186] (cpp_basics_project) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[10.829284] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/usr/include/c++/11/variant:1239:29:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from '\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K' {aka '\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K'} to '\x1b[01m\x1b[Kstd::monostate\x1b[m\x1b[K'\n"}
+[10.829386] (cpp_basics_project) StderrLine: {'line': b' 1239 |   constexpr bool operator==(\x1b[01;36m\x1b[Kmonostate\x1b[m\x1b[K, monostate) noexcept { return true; }\n'}
+[10.829485] (cpp_basics_project) StderrLine: {'line': b'      |                             \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[10.901456] (-) TimerEvent: {}
+[11.002871] (-) TimerEvent: {}
+[11.104090] (-) TimerEvent: {}
+[11.204436] (-) TimerEvent: {}
+[11.304758] (-) TimerEvent: {}
+[11.406717] (-) TimerEvent: {}
+[11.507056] (-) TimerEvent: {}
+[11.607439] (-) TimerEvent: {}
+[11.707817] (-) TimerEvent: {}
+[11.808225] (-) TimerEvent: {}
+[11.908643] (-) TimerEvent: {}
+[12.009608] (-) TimerEvent: {}
+[12.109958] (-) TimerEvent: {}
+[12.210352] (-) TimerEvent: {}
+[12.311238] (-) TimerEvent: {}
+[12.413850] (-) TimerEvent: {}
+[12.514274] (-) TimerEvent: {}
+[12.614678] (-) TimerEvent: {}
+[12.715090] (-) TimerEvent: {}
+[12.815450] (-) TimerEvent: {}
+[12.915767] (-) TimerEvent: {}
+[13.006969] (cpp_basics_project) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1\n'}
+[13.007296] (cpp_basics_project) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2\n'}
+[13.009192] (cpp_basics_project) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[13.010393] (cpp_basics_project) CommandEnded: {'returncode': 2}
+[13.015852] (-) TimerEvent: {}
+[13.116148] (-) TimerEvent: {}
+[13.216483] (-) TimerEvent: {}
+[13.317023] (-) TimerEvent: {}
+[13.419806] (-) TimerEvent: {}
+[13.520192] (-) TimerEvent: {}
+[13.532832] (cpp_basics_project) JobEnded: {'identifier': 'cpp_basics_project', 'rc': 2}
+[13.596321] (-) EventReactorShutdown: {}

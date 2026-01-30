@@ -1,0 +1,20 @@
+[0.029s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.146s] [ 33%] Built target robot_interface
+[0.173s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.213s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[5.110s] [ 55%] [32m[1mLinking CXX executable robot_control_classed[0m
+[5.884s] /usr/bin/ld: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o: warning: relocation against `_ZN12RobotControl9userInputB5cxx11E' in read-only section `.text._ZN12RobotControl11inputThreadEv[_ZN12RobotControl11inputThreadEv]'
+[5.989s] /usr/bin/ld: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o: in function `RobotControl::run_naive_obstacle_avoider()':
+[5.989s] robot_control_classed.cpp:(.text._ZN12RobotControl26run_naive_obstacle_avoiderEv[_ZN12RobotControl26run_naive_obstacle_avoiderEv]+0xc50): undefined reference to `RobotControl::hasUserInput'
+[5.989s] /usr/bin/ld: robot_control_classed.cpp:(.text._ZN12RobotControl26run_naive_obstacle_avoiderEv[_ZN12RobotControl26run_naive_obstacle_avoiderEv]+0xc68): undefined reference to `RobotControl::hasUserInput'
+[5.989s] /usr/bin/ld: robot_control_classed.cpp:(.text._ZN12RobotControl26run_naive_obstacle_avoiderEv[_ZN12RobotControl26run_naive_obstacle_avoiderEv]+0xc81): undefined reference to `RobotControl::userInput[abi:cxx11]'
+[5.989s] /usr/bin/ld: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o: in function `RobotControl::inputThread()':
+[5.989s] robot_control_classed.cpp:(.text._ZN12RobotControl11inputThreadEv[_ZN12RobotControl11inputThreadEv]+0x24): undefined reference to `RobotControl::hasUserInput'
+[5.990s] /usr/bin/ld: robot_control_classed.cpp:(.text._ZN12RobotControl11inputThreadEv[_ZN12RobotControl11inputThreadEv]+0x5c): undefined reference to `RobotControl::userInput[abi:cxx11]'
+[5.990s] /usr/bin/ld: robot_control_classed.cpp:(.text._ZN12RobotControl11inputThreadEv[_ZN12RobotControl11inputThreadEv]+0x70): undefined reference to `RobotControl::hasUserInput'
+[6.064s] /usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+[6.074s] collect2: error: ld returned 1 exit status
+[6.074s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:199: robot_control_classed] Error 1
+[6.074s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[6.074s] gmake: *** [Makefile:146: all] Error 2
+[6.088s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

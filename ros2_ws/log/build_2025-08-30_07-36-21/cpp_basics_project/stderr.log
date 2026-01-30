@@ -1,0 +1,4 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double, double*)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:449:9:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Krepetitive_ranges_count[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  449 |     int [01;35m[Krepetitive_ranges_count[m[K = 0;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K

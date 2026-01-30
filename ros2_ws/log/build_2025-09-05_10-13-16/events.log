@@ -1,0 +1,187 @@
+[0.000000] (-) TimerEvent: {}
+[0.078826] (cpp_basics_project) JobQueued: {'identifier': 'cpp_basics_project', 'dependencies': OrderedDict()}
+[0.079904] (cpp_basics_project) JobStarted: {'identifier': 'cpp_basics_project'}
+[0.099961] (-) TimerEvent: {}
+[0.183781] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'cmake'}
+[0.184949] (cpp_basics_project) JobProgress: {'identifier': 'cpp_basics_project', 'progress': 'build'}
+[0.186229] (cpp_basics_project) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/cpp_basics_project', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/cpp_basics_project', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://3_xterm:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '3_xterm'), ('PWD', '/home/user/ros2_ws/build/cpp_basics_project'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/home/user/ros2_ws/install/cpp_basics_project:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/common_interfaces:/home/simulations/ros2_sims_ws/install/visualization_msgs:/home/simulations/ros2_sims_ws/install/test_msgs:/home/simulations/ros2_sims_ws/install/example_interfaces:/home/simulations/ros2_sims_ws/install/action_msgs:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs:/home/simulations/ros2_sims_ws/install/trajectory_msgs:/home/simulations/ros2_sims_ws/install/test_interface_files:/home/simulations/ros2_sims_ws/install/stereo_msgs:/home/simulations/ros2_sims_ws/install/std_srvs:/home/simulations/ros2_sims_ws/install/shape_msgs:/home/simulations/ros2_sims_ws/install/sensor_msgs:/home/simulations/ros2_sims_ws/install/nav_msgs:/home/simulations/ros2_sims_ws/install/diagnostic_msgs:/home/simulations/ros2_sims_ws/install/geometry_msgs:/home/simulations/ros2_sims_ws/install/actionlib_msgs:/home/simulations/ros2_sims_ws/install/std_msgs:/home/simulations/ros2_sims_ws/install/statistics_msgs:/home/simulations/ros2_sims_ws/install/rosgraph_msgs:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs:/home/simulations/ros2_sims_ws/install/composition_interfaces:/home/simulations/ros2_sims_ws/install/rcl_interfaces:/home/simulations/ros2_sims_ws/install/lifecycle_msgs:/home/simulations/ros2_sims_ws/install/builtin_interfaces:/home/simulations/ros2_sims_ws/install/rosidl_default_runtime:/home/simulations/ros2_sims_ws/install/rosidl_default_generators:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs:/home/user/ros2_ws/install/cpp_basics_project:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/stereo_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_srvs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/shape_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/nav_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/actionlib_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/statistics_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/composition_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/rosidl_generator_rs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '3_xterm'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://3_xterm:11311'), ('ROS_HOSTNAME', '3_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/visualization_msgs/lib:/home/simulations/ros2_sims_ws/install/test_msgs/lib:/home/simulations/ros2_sims_ws/install/example_interfaces/lib:/home/simulations/ros2_sims_ws/install/action_msgs/lib:/home/simulations/ros2_sims_ws/install/unique_identifier_msgs/lib:/home/simulations/ros2_sims_ws/install/trajectory_msgs/lib:/home/simulations/ros2_sims_ws/install/stereo_msgs/lib:/home/simulations/ros2_sims_ws/install/std_srvs/lib:/home/simulations/ros2_sims_ws/install/shape_msgs/lib:/home/simulations/ros2_sims_ws/install/sensor_msgs/lib:/home/simulations/ros2_sims_ws/install/nav_msgs/lib:/home/simulations/ros2_sims_ws/install/diagnostic_msgs/lib:/home/simulations/ros2_sims_ws/install/geometry_msgs/lib:/home/simulations/ros2_sims_ws/install/actionlib_msgs/lib:/home/simulations/ros2_sims_ws/install/std_msgs/lib:/home/simulations/ros2_sims_ws/install/statistics_msgs/lib:/home/simulations/ros2_sims_ws/install/rosgraph_msgs/lib:/home/simulations/ros2_sims_ws/install/rclrs_example_msgs/lib:/home/simulations/ros2_sims_ws/install/composition_interfaces/lib:/home/simulations/ros2_sims_ws/install/rcl_interfaces/lib:/home/simulations/ros2_sims_ws/install/lifecycle_msgs/lib:/home/simulations/ros2_sims_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '918267'), ('SLOT_PREFIX', '6194258b-85a1-4c1f-9876-468d184099c7'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25531'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20003'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.200020] (-) TimerEvent: {}
+[0.375512] (-) TimerEvent: {}
+[0.475948] (-) TimerEvent: {}
+[0.576341] (-) TimerEvent: {}
+[0.676868] (-) TimerEvent: {}
+[0.677224] (cpp_basics_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target robot_control_classed\x1b[0m\n'}
+[0.775618] (cpp_basics_project) StdoutLine: {'line': b'[ 33%] Built target robot_interface\n'}
+[0.776890] (cpp_basics_project) StdoutLine: {'line': b'[ 66%] Built target robot_control_noclass\n'}
+[0.777135] (-) TimerEvent: {}
+[0.789792] (cpp_basics_project) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o\x1b[0m\n'}
+[0.877484] (-) TimerEvent: {}
+[0.979161] (-) TimerEvent: {}
+[1.085057] (-) TimerEvent: {}
+[1.185495] (-) TimerEvent: {}
+[1.286553] (-) TimerEvent: {}
+[1.387548] (-) TimerEvent: {}
+[1.488564] (-) TimerEvent: {}
+[1.588900] (-) TimerEvent: {}
+[1.689301] (-) TimerEvent: {}
+[1.789753] (-) TimerEvent: {}
+[1.890170] (-) TimerEvent: {}
+[1.990588] (-) TimerEvent: {}
+[2.091019] (-) TimerEvent: {}
+[2.191409] (-) TimerEvent: {}
+[2.291799] (-) TimerEvent: {}
+[2.392133] (-) TimerEvent: {}
+[2.492650] (-) TimerEvent: {}
+[2.593027] (-) TimerEvent: {}
+[2.693439] (-) TimerEvent: {}
+[2.793834] (-) TimerEvent: {}
+[2.901751] (-) TimerEvent: {}
+[3.075516] (-) TimerEvent: {}
+[3.175931] (-) TimerEvent: {}
+[3.276523] (-) TimerEvent: {}
+[3.377819] (-) TimerEvent: {}
+[3.478164] (-) TimerEvent: {}
+[3.578593] (-) TimerEvent: {}
+[3.679620] (-) TimerEvent: {}
+[3.780021] (-) TimerEvent: {}
+[3.880430] (-) TimerEvent: {}
+[3.980891] (-) TimerEvent: {}
+[4.081265] (-) TimerEvent: {}
+[4.181656] (-) TimerEvent: {}
+[4.282081] (-) TimerEvent: {}
+[4.382838] (-) TimerEvent: {}
+[4.483279] (-) TimerEvent: {}
+[4.583729] (-) TimerEvent: {}
+[4.684232] (-) TimerEvent: {}
+[4.785353] (-) TimerEvent: {}
+[4.885749] (-) TimerEvent: {}
+[4.986143] (-) TimerEvent: {}
+[5.086511] (-) TimerEvent: {}
+[5.186836] (-) TimerEvent: {}
+[5.287327] (-) TimerEvent: {}
+[5.387883] (-) TimerEvent: {}
+[5.488214] (-) TimerEvent: {}
+[5.588596] (-) TimerEvent: {}
+[5.688943] (-) TimerEvent: {}
+[5.789345] (-) TimerEvent: {}
+[5.890239] (-) TimerEvent: {}
+[5.990648] (-) TimerEvent: {}
+[6.091031] (-) TimerEvent: {}
+[6.191676] (-) TimerEvent: {}
+[6.292025] (-) TimerEvent: {}
+[6.392413] (-) TimerEvent: {}
+[6.493162] (-) TimerEvent: {}
+[6.595258] (-) TimerEvent: {}
+[6.695791] (-) TimerEvent: {}
+[6.796144] (-) TimerEvent: {}
+[6.897408] (-) TimerEvent: {}
+[6.999275] (-) TimerEvent: {}
+[7.175522] (-) TimerEvent: {}
+[7.276114] (-) TimerEvent: {}
+[7.376564] (-) TimerEvent: {}
+[7.477018] (-) TimerEvent: {}
+[7.577431] (-) TimerEvent: {}
+[7.678240] (-) TimerEvent: {}
+[7.778647] (-) TimerEvent: {}
+[7.879397] (-) TimerEvent: {}
+[7.981238] (-) TimerEvent: {}
+[8.081626] (-) TimerEvent: {}
+[8.181985] (-) TimerEvent: {}
+[8.282388] (-) TimerEvent: {}
+[8.382748] (-) TimerEvent: {}
+[8.483097] (-) TimerEvent: {}
+[8.583477] (-) TimerEvent: {}
+[8.683915] (-) TimerEvent: {}
+[8.785308] (-) TimerEvent: {}
+[8.886332] (-) TimerEvent: {}
+[8.986652] (-) TimerEvent: {}
+[9.087042] (-) TimerEvent: {}
+[9.187842] (-) TimerEvent: {}
+[9.288650] (-) TimerEvent: {}
+[9.389105] (-) TimerEvent: {}
+[9.489559] (-) TimerEvent: {}
+[9.590526] (-) TimerEvent: {}
+[9.690902] (-) TimerEvent: {}
+[9.791317] (-) TimerEvent: {}
+[9.891697] (-) TimerEvent: {}
+[9.992027] (-) TimerEvent: {}
+[10.092426] (-) TimerEvent: {}
+[10.192826] (-) TimerEvent: {}
+[10.293261] (-) TimerEvent: {}
+[10.393654] (-) TimerEvent: {}
+[10.494684] (-) TimerEvent: {}
+[10.595977] (-) TimerEvent: {}
+[10.696314] (-) TimerEvent: {}
+[10.796698] (-) TimerEvent: {}
+[10.897027] (-) TimerEvent: {}
+[11.075686] (-) TimerEvent: {}
+[11.176212] (-) TimerEvent: {}
+[11.276952] (-) TimerEvent: {}
+[11.377732] (-) TimerEvent: {}
+[11.478085] (-) TimerEvent: {}
+[11.578535] (-) TimerEvent: {}
+[11.678917] (-) TimerEvent: {}
+[11.779259] (-) TimerEvent: {}
+[11.879664] (-) TimerEvent: {}
+[11.980065] (-) TimerEvent: {}
+[12.080411] (-) TimerEvent: {}
+[12.180785] (-) TimerEvent: {}
+[12.281108] (-) TimerEvent: {}
+[12.382161] (-) TimerEvent: {}
+[12.482931] (-) TimerEvent: {}
+[12.583261] (-) TimerEvent: {}
+[12.684083] (-) TimerEvent: {}
+[12.785033] (-) TimerEvent: {}
+[12.885427] (-) TimerEvent: {}
+[12.985838] (-) TimerEvent: {}
+[13.086256] (-) TimerEvent: {}
+[13.186703] (-) TimerEvent: {}
+[13.287114] (-) TimerEvent: {}
+[13.387469] (-) TimerEvent: {}
+[13.487836] (-) TimerEvent: {}
+[13.507206] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:\x1b[m\x1b[K In member function '\x1b[01m\x1b[Kvoid RobotControl::inputThread()\x1b[m\x1b[K':\n"}
+[13.507495] (cpp_basics_project) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:38:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kfound '\x1b[01m\x1b[K:\x1b[m\x1b[K' in nested-name-specifier, expected '\x1b[01m\x1b[K::\x1b[m\x1b[K'\n"}
+[13.507591] (cpp_basics_project) StderrLine: {'line': b'   38 |       std::cout << "Got input: " << userInput << std \x1b[01;31m\x1b[K:\x1b[m\x1b[K endl;\n'}
+[13.507662] (cpp_basics_project) StderrLine: {'line': b'      |                                                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[13.507733] (cpp_basics_project) StderrLine: {'line': b'      |                                                      \x1b[32m\x1b[K::\x1b[m\x1b[K\n'}
+[13.587958] (-) TimerEvent: {}
+[13.688690] (-) TimerEvent: {}
+[13.789086] (-) TimerEvent: {}
+[13.889436] (-) TimerEvent: {}
+[13.989853] (-) TimerEvent: {}
+[14.090251] (-) TimerEvent: {}
+[14.190687] (-) TimerEvent: {}
+[14.291565] (-) TimerEvent: {}
+[14.391964] (-) TimerEvent: {}
+[14.492877] (-) TimerEvent: {}
+[14.593279] (-) TimerEvent: {}
+[14.693764] (-) TimerEvent: {}
+[14.794665] (-) TimerEvent: {}
+[14.895467] (-) TimerEvent: {}
+[14.995920] (-) TimerEvent: {}
+[15.096537] (-) TimerEvent: {}
+[15.196932] (-) TimerEvent: {}
+[15.297305] (-) TimerEvent: {}
+[15.397685] (-) TimerEvent: {}
+[15.498099] (-) TimerEvent: {}
+[15.598815] (-) TimerEvent: {}
+[15.699095] (-) TimerEvent: {}
+[15.875542] (-) TimerEvent: {}
+[15.976487] (-) TimerEvent: {}
+[16.076819] (-) TimerEvent: {}
+[16.177205] (-) TimerEvent: {}
+[16.277893] (-) TimerEvent: {}
+[16.378608] (-) TimerEvent: {}
+[16.475925] (cpp_basics_project) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1\n'}
+[16.476591] (cpp_basics_project) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2\n'}
+[16.476731] (cpp_basics_project) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[16.478972] (cpp_basics_project) CommandEnded: {'returncode': 2}
+[16.479693] (-) TimerEvent: {}
+[16.580052] (-) TimerEvent: {}
+[16.681103] (-) TimerEvent: {}
+[16.781481] (-) TimerEvent: {}
+[16.881861] (-) TimerEvent: {}
+[16.982241] (-) TimerEvent: {}
+[17.082813] (-) TimerEvent: {}
+[17.084965] (cpp_basics_project) JobEnded: {'identifier': 'cpp_basics_project', 'rc': 2}
+[17.086383] (-) EventReactorShutdown: {}

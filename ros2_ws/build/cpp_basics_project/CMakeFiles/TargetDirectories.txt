@@ -1,0 +1,12 @@
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/uninstall.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/cpp_basics_project_uninstall.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/robot_interface.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/robot_control_noclass.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/robot_control_classed.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/test.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/edit_cache.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/rebuild_cache.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/list_install_components.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/install.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/install/local.dir
+/home/user/ros2_ws/build/cpp_basics_project/CMakeFiles/install/strip.dir

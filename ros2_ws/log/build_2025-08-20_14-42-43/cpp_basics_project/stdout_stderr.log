@@ -1,0 +1,41 @@
+[ 11%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_interface_class.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_interface_class.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/robot_interface.dir/src/robot_interface_class.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:301:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before '[01m[K[[m[K' token
+  301 |   double[01;31m[K[[m[K] _get_front_laser_scans() {
+      |         [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:317:33:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Klaser_scans[m[K'
+  317 |   double _get_min_scan(double[] [01;31m[Klaser_scans[m[K) {
+      |                                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:296:36:[m[K [01;31m[Kerror: [m[K'[01m[K_get_front_laser_scans[m[K' was not declared in this scope; did you mean '[01m[Kfront_laser_scans[m[K'?
+  296 |     double front_laser_scans[90] = [01;31m[K_get_front_laser_scans[m[K();
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                    [32m[Kfront_laser_scans[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kdouble RobotControl::_get_min_scan(double*)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:319:10:[m[K [01;31m[Kerror: [m[K'[01m[Kj[m[K' was not declared in this scope; did you mean '[01m[Kjn[m[K'?
+  319 |     for ([01;31m[Kj[m[K = 0; j < 90; j++) {
+      |          [01;31m[K^[m[K
+      |          [32m[Kjn[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:320:22:[m[K [01;31m[Kerror: [m[K'[01m[Kfront_laser_scans[m[K' was not declared in this scope
+  320 |       if (std::isinf([01;31m[Kfront_laser_scans[m[K[j] == false) &&
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:335:10:[m[K [01;31m[Kerror: [m[K'[01m[Kj[m[K' was not declared in this scope; did you mean '[01m[Kjn[m[K'?
+  335 |     for ([01;31m[Kj[m[K = 0; j < 90; j++) {
+      |          [01;31m[K^[m[K
+      |          [32m[Kjn[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:336:22:[m[K [01;31m[Kerror: [m[K'[01m[Kfront_laser_scans[m[K' was not declared in this scope
+  336 |       if (std::isinf([01;31m[Kfront_laser_scans[m[K[j] == false)) {
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/robot_interface.dir/build.make:76: CMakeFiles/robot_interface.dir/src/robot_interface_class.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:76: CMakeFiles/robot_control_classed.dir/src/robot_interface_class.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:76: CMakeFiles/robot_control_noclass.dir/src/robot_interface_class.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_interface.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

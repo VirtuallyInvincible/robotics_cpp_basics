@@ -1,0 +1,143 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 66%] Built target robot_control_noclass
+[ 66%] Built target robot_interface
+[ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:22:3:[m[K [01;31m[Kerror: [m[K'[01m[Kstring[m[K' does not name a type; did you mean '[01m[Kstdin[m[K'?
+   22 |   [01;31m[Kstring[m[K const OBSTACLE_DISTANCE_THRESHOLD = 0.3;
+      |   [01;31m[K^~~~~~[m[K
+      |   [32m[Kstdin[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::perform_direction_tracking()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:345:18:[m[K [01;31m[Kerror: [m[K'[01m[Koritentations[m[K' was not declared in this scope; did you mean '[01m[Korientations[m[K'?
+  345 |     double yaw = [01;31m[Koritentations[m[K[3];
+      |                  [01;31m[K^~~~~~~~~~~~~[m[K
+      |                  [32m[Korientations[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:346:5:[m[K [01;31m[Kerror: [m[K'[01m[Kstring[m[K' was not declared in this scope
+  346 |     [01;31m[Kstring[m[K direction;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:346:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/11/iosfwd:39[m[K,
+                 from [01m[K/usr/include/c++/11/system_error:40[m[K,
+                 from [01m[K/usr/include/c++/11/mutex:42[m[K,
+                 from [01m[K/usr/include/c++/11/future:38[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[01m[K/usr/include/c++/11/bits/stringfwd.h:79:33:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::string[m[K'
+   79 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+      |                                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+                 from [01m[K/usr/include/c++/11/system_error:41[m[K,
+                 from [01m[K/usr/include/c++/11/mutex:42[m[K,
+                 from [01m[K/usr/include/c++/11/future:38[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[01m[K/usr/include/c++/11/string:67:11:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::pmr::string[m[K'
+   67 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+      |           [01;36m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:348:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  348 |       [01;31m[Kdirection[m[K = "-N-";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:350:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  350 |       [01;31m[Kdirection[m[K = "NNW";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:352:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  352 |       [01;31m[Kdirection[m[K = "N-W";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:354:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  354 |       [01;31m[Kdirection[m[K = "WNW";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:356:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  356 |       [01;31m[Kdirection[m[K = "-W-";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:358:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  358 |       [01;31m[Kdirection[m[K = "WSW";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:360:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  360 |       [01;31m[Kdirection[m[K = "S-W";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:362:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  362 |       [01;31m[Kdirection[m[K = "SSW";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:364:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  364 |       [01;31m[Kdirection[m[K = "-S-";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:366:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  366 |       [01;31m[Kdirection[m[K = "SSE";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:368:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  368 |       [01;31m[Kdirection[m[K = "S-E";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:370:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  370 |       [01;31m[Kdirection[m[K = "ESE";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:372:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  372 |       [01;31m[Kdirection[m[K = "-E-";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:374:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  374 |       [01;31m[Kdirection[m[K = "ENE";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:376:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  376 |       [01;31m[Kdirection[m[K = "N-E";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:378:7:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  378 |       [01;31m[Kdirection[m[K = "NNE";
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:380:18:[m[K [01;31m[Kerror: [m[K'[01m[Kdirection[m[K' was not declared in this scope; did you mean '[01m[Ksigaction[m[K'?
+  380 |     std::cout << [01;31m[Kdirection[m[K << std::endl;
+      |                  [01;31m[K^~~~~~~~~[m[K
+      |                  [32m[Ksigaction[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:437:23:[m[K [01;31m[Kerror: [m[K'[01m[KOBSTACLE_DISTANCE_THRESHOLD[m[K' was not declared in this scope
+  437 |       if (min_front > [01;31m[KOBSTACLE_DISTANCE_THRESHOLD[m[K) {
+      |                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:467:7:[m[K [01;31m[Kerror: [m[K'[01m[Kstring[m[K' was not declared in this scope
+  467 |       [01;31m[Kstring[m[K angular_velocity = angular_velocities[1] + ", " +
+      |       [01;31m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:467:7:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/usr/include/c++/11/iosfwd:39[m[K,
+                 from [01m[K/usr/include/c++/11/system_error:40[m[K,
+                 from [01m[K/usr/include/c++/11/mutex:42[m[K,
+                 from [01m[K/usr/include/c++/11/future:38[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[01m[K/usr/include/c++/11/bits/stringfwd.h:79:33:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::string[m[K'
+   79 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+      |                                 [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+                 from [01m[K/usr/include/c++/11/system_error:41[m[K,
+                 from [01m[K/usr/include/c++/11/mutex:42[m[K,
+                 from [01m[K/usr/include/c++/11/future:38[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+                 from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[01m[K/usr/include/c++/11/string:67:11:[m[K [01;36m[Knote: [m[K  '[01m[Kstd::pmr::string[m[K'
+   67 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+      |           [01;36m[K^~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:470:44:[m[K [01;31m[Kerror: [m[K'[01m[Kangular_velocity[m[K' was not declared in this scope; did you mean '[01m[Kangular_velocities[m[K'?
+  470 |       std::cout << "Angular velocity: " << [01;31m[Kangular_velocity[m[K << std::endl;
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                            [32m[Kangular_velocities[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:474:14:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K;[m[K' before '[01m[Klinear_acceleration[m[K'
+  474 |       string [01;31m[Klinear_acceleration[m[K = linear_acceleration_values[0] + ", " +
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:477:47:[m[K [01;31m[Kerror: [m[K'[01m[Klinear_acceleration[m[K' was not declared in this scope; did you mean '[01m[Kget_linear_acceleration[m[K'?
+  477 |       std::cout << "Linear acceleration: " << [01;31m[Klinear_acceleration[m[K << std::endl;
+      |                                               [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |                                               [32m[Kget_linear_acceleration[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

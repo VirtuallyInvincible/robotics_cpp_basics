@@ -1,0 +1,114 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:257:51:[m[K [01;31m[Kerror: [m[Kno matching function for call to '[01m[KRobotControl::RobotControl()[m[K'
+  257 |     RobotControl robot_control = new RobotControl([01;31m[K)[m[K;
+      |                                                   [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:24:3:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[KRobotControl::RobotControl(std::shared_ptr<RobotInterface>)[m[K'
+   24 |   [01;36m[KRobotControl[m[K(std::shared_ptr<RobotInterface> robot_interface) {
+      |   [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:24:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:21:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[KRobotControl::RobotControl(const RobotControl&)[m[K'
+   21 | class [01;36m[KRobotControl[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:21:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:258:35:[m[K [01;31m[Kerror: [m[K'[01m[Kvoid RobotControl::print_velocities()[m[K' is private within this context
+  258 |     [01;31m[Krobot_control.print_velocities()[m[K;
+      |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:209:8:[m[K [01;36m[Knote: [m[Kdeclared private here
+  209 |   void [01;36m[Kprint_velocities[m[K() {
+      |        [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:259:5:[m[K [01;31m[Kerror: [m[K'[01m[Kmove_robot_front[m[K' was not declared in this scope
+  259 |     [01;31m[Kmove_robot_front[m[K(1.000);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:261:5:[m[K [01;31m[Kerror: [m[K'[01m[Kprint_velocities[m[K' was not declared in this scope
+  261 |     [01;31m[Kprint_velocities[m[K();
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:262:5:[m[K [01;31m[Kerror: [m[K'[01m[Kstop_robot[m[K' was not declared in this scope
+  262 |     [01;31m[Kstop_robot[m[K();
+      |     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:264:5:[m[K [01;31m[Kerror: [m[K'[01m[Kmove_robot_back[m[K' was not declared in this scope
+  264 |     [01;31m[Kmove_robot_back[m[K(1.000);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:268:5:[m[K [01;31m[Kerror: [m[K'[01m[Kturn_robot_left[m[K' was not declared in this scope
+  268 |     [01;31m[Kturn_robot_left[m[K(1.000);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:271:5:[m[K [01;31m[Kerror: [m[K'[01m[Kturn_robot_right[m[K' was not declared in this scope
+  271 |     [01;31m[Kturn_robot_right[m[K(1.000);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:275:5:[m[K [01;31m[Kerror: [m[K'[01m[Ktimed_move_front[m[K' was not declared in this scope
+  275 |     [01;31m[Ktimed_move_front[m[K(1.000, 1000);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:276:5:[m[K [01;31m[Kerror: [m[K'[01m[Ktimed_move_back[m[K' was not declared in this scope
+  276 |     [01;31m[Ktimed_move_back[m[K(1.000, 1000);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:277:5:[m[K [01;31m[Kerror: [m[K'[01m[Ktimed_turn_left[m[K' was not declared in this scope
+  277 |     [01;31m[Ktimed_turn_left[m[K(1.000, 1000);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:278:5:[m[K [01;31m[Kerror: [m[K'[01m[Ktimed_turn_right[m[K' was not declared in this scope
+  278 |     [01;31m[Ktimed_turn_right[m[K(1.000, 1000);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:279:5:[m[K [01;31m[Kerror: [m[K'[01m[Kmove_distance_front[m[K' was not declared in this scope
+  279 |     [01;31m[Kmove_distance_front[m[K(1.000, 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:280:5:[m[K [01;31m[Kerror: [m[K'[01m[Kmove_distance_back[m[K' was not declared in this scope
+  280 |     [01;31m[Kmove_distance_back[m[K(1.000, 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:281:5:[m[K [01;31m[Kerror: [m[K'[01m[Kturn_angle_left[m[K' was not declared in this scope
+  281 |     [01;31m[Kturn_angle_left[m[K(1.000, 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:282:5:[m[K [01;31m[Kerror: [m[K'[01m[Kturn_angle_right[m[K' was not declared in this scope
+  282 |     [01;31m[Kturn_angle_right[m[K(1.000, 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:283:44:[m[K [01;31m[Kerror: [m[K'[01m[Kget_minimum_scan_angle[m[K' was not declared in this scope
+  283 |     std::cout << "minimum scan angle: " << [01;31m[Kget_minimum_scan_angle[m[K()
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:285:44:[m[K [01;31m[Kerror: [m[K'[01m[Kget_maximum_scan_angle[m[K' was not declared in this scope
+  285 |     std::cout << "maximum scan angle: " << [01;31m[Kget_maximum_scan_angle[m[K()
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:287:41:[m[K [01;31m[Kerror: [m[K'[01m[Kget_angle_increment[m[K' was not declared in this scope
+  287 |     std::cout << "angle increment: " << [01;31m[Kget_angle_increment[m[K() << std::endl;
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:288:44:[m[K [01;31m[Kerror: [m[K'[01m[Kget_minimum_scan_range[m[K' was not declared in this scope
+  288 |     std::cout << "minimum scan range: " << [01;31m[Kget_minimum_scan_range[m[K()
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:290:44:[m[K [01;31m[Kerror: [m[K'[01m[Kget_maximum_scan_range[m[K' was not declared in this scope
+  290 |     std::cout << "maximum scan range: " << [01;31m[Kget_maximum_scan_range[m[K()
+      |                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:292:39:[m[K [01;31m[Kerror: [m[K'[01m[Kget_all_scan_ranges[m[K' was not declared in this scope
+  292 |     std::vector<double> scan_ranges = [01;31m[Kget_all_scan_ranges[m[K();
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:297:43:[m[K [01;31m[Kerror: [m[K'[01m[Kget_scan_range_by_index[m[K' was not declared in this scope
+  297 |     std::cout << "Scan range of 1.0: " << [01;31m[Kget_scan_range_by_index[m[K(1)
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:299:42:[m[K [01;31m[Kerror: [m[K'[01m[Kget_front_scan_range[m[K' was not declared in this scope
+  299 |     std::cout << "Front scan range: " << [01;31m[Kget_front_scan_range[m[K() << std::endl;
+      |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:300:41:[m[K [01;31m[Kerror: [m[K'[01m[Kget_back_scan_range[m[K' was not declared in this scope
+  300 |     std::cout << "Back scan range: " << [01;31m[Kget_back_scan_range[m[K() << std::endl;
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:301:41:[m[K [01;31m[Kerror: [m[K'[01m[Kget_left_scan_range[m[K' was not declared in this scope
+  301 |     std::cout << "Left scan range: " << [01;31m[Kget_left_scan_range[m[K() << std::endl;
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:302:42:[m[K [01;31m[Kerror: [m[K'[01m[Kget_right_scan_range[m[K' was not declared in this scope
+  302 |     std::cout << "Right scan range: " << [01;31m[Kget_right_scan_range[m[K() << std::endl;
+      |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:303:39:[m[K [01;31m[Kerror: [m[K'[01m[Kget_current_position[m[K' was not declared in this scope
+  303 |     std::map<int, double> positions = [01;31m[Kget_current_position[m[K();
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:308:42:[m[K [01;31m[Kerror: [m[K'[01m[Kget_current_orientation[m[K' was not declared in this scope; did you mean '[01m[Kget_current_dir_name[m[K'?
+  308 |     std::map<int, double> orientations = [01;31m[Kget_current_orientation[m[K();
+      |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                          [32m[Kget_current_dir_name[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:314:23:[m[K [01;31m[Kerror: [m[K'[01m[Kget_euclidean_distance[m[K' was not declared in this scope
+  314 |     double distance = [01;31m[Kget_euclidean_distance[m[K(positions, positions_2);
+      |                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:316:48:[m[K [01;31m[Kerror: [m[K'[01m[Kget_angular_velocities[m[K' was not declared in this scope; did you mean '[01m[Kangular_velocities[m[K'?
+  316 |     std::map<int, double> angular_velocities = [01;31m[Kget_angular_velocities[m[K();
+      |                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[Kangular_velocities[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:321:49:[m[K [01;31m[Kerror: [m[K'[01m[Kget_linear_acceleration[m[K' was not declared in this scope; did you mean '[01m[Klinear_acceleration[m[K'?
+  321 |     std::map<int, double> linear_acceleration = [01;31m[Kget_linear_acceleration[m[K();
+      |                                                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                 [32m[Klinear_acceleration[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

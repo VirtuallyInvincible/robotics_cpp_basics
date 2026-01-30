@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 33%] Built target robot_control_noclass
+[ 66%] Built target robot_interface
+[ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double, double*)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:322:20:[m[K [01;31m[Kerror: [m[K'[01m[KOBSTACLE_DISTANCE_THRESHOLD[m[K' was not declared in this scope; did you mean '[01m[KOBSTACLE_DISTANCE_THRESHOLD_RED[m[K'?
+  322 |     if (min_scan > [01;31m[KOBSTACLE_DISTANCE_THRESHOLD[m[K) {
+      |                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                    [32m[KOBSTACLE_DISTANCE_THRESHOLD_RED[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:464:16:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kspeed[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  464 |         double [01;35m[Kspeed[m[K = min_front <= OBSTACLE_DISTANCE_THRESHOLD_YELLOW
+      |                [01;35m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

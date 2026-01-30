@@ -1,0 +1,13 @@
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:328:34:[m[K [01;31m[Kerror: [m[Kconversion from '[01m[KRobotControl*[m[K' to non-scalar type '[01m[KRobotControl[m[K' requested
+  328 |     RobotControl robot_control = [01;31m[Knew RobotControl(robot_interface)[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:329:23:[m[K [01;31m[Kerror: [m[K'[01m[Kvoid RobotControl::Test()[m[K' is private within this context
+  329 |     [01;31m[Krobot_control.Test()[m[K;
+      |     [01;31m[K~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:215:8:[m[K [01;36m[Knote: [m[Kdeclared private here
+  215 |   void [01;36m[KTest[m[K() {
+      |        [01;36m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

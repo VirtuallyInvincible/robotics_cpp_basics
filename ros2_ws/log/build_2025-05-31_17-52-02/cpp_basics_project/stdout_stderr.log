@@ -1,0 +1,10 @@
+[ 11%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[ 44%] Built target robot_interface
+[ 55%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable robot_control_classed[0m
+[ 77%] [32m[1mLinking CXX executable robot_control_noclass[0m
+[ 88%] Built target robot_control_classed
+gmake[2]: *** Deleting file 'robot_control_noclass'
+gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:199: robot_control_noclass] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

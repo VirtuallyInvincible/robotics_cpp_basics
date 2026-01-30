@@ -1,0 +1,17 @@
+[0.030s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.150s] [ 33%] Built target robot_interface
+[0.202s] [ 66%] Built target robot_control_classed
+[0.224s] [35m[1mConsolidate compiler generated dependencies of target robot_control_noclass[0m
+[0.259s] [ 77%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[3.883s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[3.883s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:280:14:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before '[01m[Kdouble[m[K'
+[3.883s]   280 |     foreach ([01;31m[Kdouble[m[K scan_range in scan_ranges) {
+[3.884s]       |              [01;31m[K^~~~~~[m[K
+[3.888s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_noclass.cpp:280:5:[m[K [01;31m[Kerror: [m[K'[01m[Kforeach[m[K' was not declared in this scope; did you mean '[01m[Kfread[m[K'?
+[3.889s]   280 |     [01;31m[Kforeach[m[K (double scan_range in scan_ranges) {
+[3.889s]       |     [01;31m[K^~~~~~~[m[K
+[3.889s]       |     [32m[Kfread[m[K
+[4.602s] gmake[2]: *** [CMakeFiles/robot_control_noclass.dir/build.make:90: CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o] Error 1
+[4.603s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/robot_control_noclass.dir/all] Error 2
+[4.604s] gmake: *** [Makefile:146: all] Error 2
+[4.604s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

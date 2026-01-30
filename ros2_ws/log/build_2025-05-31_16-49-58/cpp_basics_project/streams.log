@@ -1,0 +1,24 @@
+[0.018s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.088s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.102s] [ 33%] Built target robot_interface
+[0.109s] [ 66%] Built target robot_control_noclass
+[0.117s] [ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[2.847s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::Test()[m[K':
+[2.847s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:218:5:[m[K [01;31m[Kerror: [m[K'[01m[Ksleep_ms[m[K' was not declared in this scope; did you mean '[01m[Ksleep[m[K'?
+[2.847s]   218 |     [01;31m[Ksleep_ms[m[K(1000);
+[2.847s]       |     [01;31m[K^~~~~~~~[m[K
+[2.847s]       |     [32m[Ksleep[m[K
+[2.855s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[2.855s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:328:34:[m[K [01;31m[Kerror: [m[Kconversion from '[01m[KRobotControl*[m[K' to non-scalar type '[01m[KRobotControl[m[K' requested
+[2.855s]   328 |     RobotControl robot_control = [01;31m[Knew RobotControl(robot_interface)[m[K;
+[2.855s]       |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.855s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:329:23:[m[K [01;31m[Kerror: [m[K'[01m[Kvoid RobotControl::Test()[m[K' is private within this context
+[2.855s]   329 |     [01;31m[Krobot_control.Test()[m[K;
+[2.855s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~^~[m[K
+[2.855s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:215:8:[m[K [01;36m[Knote: [m[Kdeclared private here
+[2.855s]   215 |   void [01;36m[KTest[m[K() {
+[2.855s]       |        [01;36m[K^~~~[m[K
+[3.437s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[3.437s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[3.437s] gmake: *** [Makefile:146: all] Error 2
+[3.439s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

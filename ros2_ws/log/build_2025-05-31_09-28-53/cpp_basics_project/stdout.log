@@ -1,0 +1,6 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_interface[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control_noclass[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[ 33%] Built target robot_interface
+[ 55%] [32mBuilding CXX object CMakeFiles/robot_control_noclass.dir/src/robot_control_noclass.cpp.o[0m
+[ 77%] Built target robot_control_classed

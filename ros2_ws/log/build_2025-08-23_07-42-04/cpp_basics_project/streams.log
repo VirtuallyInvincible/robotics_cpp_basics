@@ -1,0 +1,18 @@
+[0.020s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.127s] [ 33%] Built target robot_control_noclass
+[0.132s] [ 66%] Built target robot_interface
+[0.169s] [ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[3.270s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::_check_obstacle(double, double*)[m[K':
+[3.271s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:322:20:[m[K [01;31m[Kerror: [m[K'[01m[KOBSTACLE_DISTANCE_THRESHOLD[m[K' was not declared in this scope; did you mean '[01m[KOBSTACLE_DISTANCE_THRESHOLD_RED[m[K'?
+[3.271s]   322 |     if (min_scan > [01;31m[KOBSTACLE_DISTANCE_THRESHOLD[m[K) {
+[3.271s]       |                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.271s]       |                    [32m[KOBSTACLE_DISTANCE_THRESHOLD_RED[m[K
+[3.282s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[3.282s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:464:16:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kspeed[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.282s]   464 |         double [01;35m[Kspeed[m[K = min_front <= OBSTACLE_DISTANCE_THRESHOLD_YELLOW
+[3.282s]       |                [01;35m[K^~~~~[m[K
+[3.971s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[3.971s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[3.971s] gmake: *** [Makefile:146: all] Error 2
+[3.977s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

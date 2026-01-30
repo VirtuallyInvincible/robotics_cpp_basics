@@ -1,0 +1,15 @@
+[0.024s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.146s] [ 33%] Built target robot_interface
+[0.174s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.201s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[3.668s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::predict_obstacle()[m[K':
+[3.668s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:318:23:[m[K [01;31m[Kerror: [m[K'[01m[Kcmath[m[K' has not been declared
+[3.668s]   318 |     double min_scan = [01;31m[Kcmath[m[K::infinity;
+[3.668s]       |                       [01;31m[K^~~~~[m[K
+[3.679s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:322:9:[m[K [01;31m[Kerror: [m[K'[01m[Kscan_range[m[K' was not declared in this scope
+[3.679s]   322 |         [01;31m[Kscan_range[m[K = front_laser_scans[j];
+[3.679s]       |         [01;31m[K^~~~~~~~~~[m[K
+[4.373s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.373s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.373s] gmake: *** [Makefile:146: all] Error 2
+[4.376s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

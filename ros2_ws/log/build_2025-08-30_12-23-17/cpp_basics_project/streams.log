@@ -1,0 +1,29 @@
+[0.037s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.180s] [ 33%] Built target robot_interface
+[0.225s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.273s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[4.105s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:632:34:[m[K [01;31m[Kerror: [m[Kexpected identifier before '[01m[Kfalse[m[K'
+[4.105s]   632 |   std::atomic<bool> hasUserInput([01;31m[Kfalse[m[K);
+[4.106s]       |                                  [01;31m[K^~~~~[m[K
+[4.106s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:632:34:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' or '[01m[K...[m[K' before '[01m[Kfalse[m[K'
+[4.160s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[4.161s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:618:23:[m[K [01;31m[Kerror: [m[Kcannot convert '[01m[KRobotControl::hasUserInput[m[K' from type '[01m[Kstd::atomic<bool> (RobotControl::)(int)[m[K' to type '[01m[Kbool[m[K'
+[4.161s]   618 |       if (hasUserInput[01;31m[K)[m[K {
+[4.161s]       |                       [01;31m[K^[m[K
+[4.161s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:619:9:[m[K [01;31m[Kerror: [m[Kinvalid use of member function '[01m[Kstd::atomic<bool> RobotControl::hasUserInput(int)[m[K' (did you forget the '[01m[K()[m[K' ?)
+[4.161s]   619 |         [01;31m[KhasUserInput[m[K = false;
+[4.161s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[4.161s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In static member function '[01m[Kstatic void RobotControl::inputThread()[m[K':
+[4.162s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:645:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member '[01m[KRobotControl::userInput[m[K' in static member function
+[4.162s]   645 |       [01;31m[KuserInput[m[K = tmp;
+[4.162s]       |       [01;31m[K^~~~~~~~~[m[K
+[4.162s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:633:15:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.162s]   633 |   std::string [01;36m[KuserInput[m[K;
+[4.162s]       |               [01;36m[K^~~~~~~~~[m[K
+[4.163s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:646:7:[m[K [01;31m[Kerror: [m[Kinvalid use of member function '[01m[Kstd::atomic<bool> RobotControl::hasUserInput(int)[m[K' (did you forget the '[01m[K()[m[K' ?)
+[4.163s]   646 |       [01;31m[KhasUserInput[m[K = true;
+[4.163s]       |       [01;31m[K^~~~~~~~~~~~[m[K
+[4.936s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[4.937s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[4.937s] gmake: *** [Makefile:146: all] Error 2
+[4.939s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8

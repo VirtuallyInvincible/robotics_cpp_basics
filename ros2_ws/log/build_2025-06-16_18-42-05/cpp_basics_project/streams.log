@@ -1,0 +1,1058 @@
+[0.022s] Invoking command in '/home/user/ros2_ws/build/cpp_basics_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
+[0.105s] [35m[1mConsolidate compiler generated dependencies of target robot_control_classed[0m
+[0.122s] [ 33%] Built target robot_interface
+[0.126s] [ 66%] Built target robot_control_noclass
+[0.132s] [ 77%] [32mBuilding CXX object CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o[0m
+[3.057s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:[m[K In member function '[01m[Kvoid RobotControl::run_naive_obstacle_avoider()[m[K':
+[3.058s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:44:[m[K [01;31m[Kerror: [m[Kno match for '[01m[Koperator<<[m[K' (operand types are '[01m[Kstd::basic_ostream<char>[m[K' and '[01m[Kvoid[m[K')
+[3.058s]   481 |       [32m[Kstd::cout << "Obstacle prediction: "[m[K [01;31m[K<<[m[K [34m[Kpredict_obstacle()[m[K << std::endl;
+[3.058s]       |       [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K [01;31m[K^~[m[K [34m[K~~~~~~~~~~~~~~~~~~[m[K
+[3.058s]       |                 [32m[K|[m[K                                             [34m[K|[m[K
+[3.060s]       |                 [32m[Kstd::basic_ostream<char>[m[K                      [34m[Kvoid[m[K
+[3.060s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.062s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.063s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.063s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.064s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.064s] [01m[K/usr/include/c++/11/ostream:108:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ostream_type& (*)(std::basic_ostream<_CharT, _Traits>::__ostream_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.064s]   108 |       [01;36m[Koperator[m[K<<(__ostream_type& (*__pf)(__ostream_type&))
+[3.065s]       |       [01;36m[K^~~~~~~~[m[K
+[3.065s] [01m[K/usr/include/c++/11/ostream:108:36:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__ostream_type& (*)(std::basic_ostream<char>::__ostream_type&)[m[K' {aka '[01m[Kstd::basic_ostream<char>& (*)(std::basic_ostream<char>&)[m[K'}
+[3.065s]   108 |       operator<<([01;36m[K__ostream_type& (*__pf)(__ostream_type&)[m[K)
+[3.065s]       |                  [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.065s] [01m[K/usr/include/c++/11/ostream:117:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ios_type& (*)(std::basic_ostream<_CharT, _Traits>::__ios_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>; std::basic_ostream<_CharT, _Traits>::__ios_type = std::basic_ios<char>][m[K'
+[3.065s]   117 |       [01;36m[Koperator[m[K<<(__ios_type& (*__pf)(__ios_type&))
+[3.065s]       |       [01;36m[K^~~~~~~~[m[K
+[3.065s] [01m[K/usr/include/c++/11/ostream:117:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__ios_type& (*)(std::basic_ostream<char>::__ios_type&)[m[K' {aka '[01m[Kstd::basic_ios<char>& (*)(std::basic_ios<char>&)[m[K'}
+[3.065s]   117 |       operator<<([01;36m[K__ios_type& (*__pf)(__ios_type&)[m[K)
+[3.065s]       |                  [01;36m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[3.066s] [01m[K/usr/include/c++/11/ostream:127:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::ios_base& (*)(std::ios_base&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.066s]   127 |       [01;36m[Koperator[m[K<<(ios_base& (*__pf) (ios_base&))
+[3.066s]       |       [01;36m[K^~~~~~~~[m[K
+[3.066s] [01m[K/usr/include/c++/11/ostream:127:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::ios_base& (*)(std::ios_base&)[m[K'
+[3.066s]   127 |       operator<<([01;36m[Kios_base& (*__pf) (ios_base&)[m[K)
+[3.066s]       |                  [01;36m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.066s] [01m[K/usr/include/c++/11/ostream:166:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.066s]   166 |       [01;36m[Koperator[m[K<<(long __n)
+[3.066s]       |       [01;36m[K^~~~~~~~[m[K
+[3.066s] [01m[K/usr/include/c++/11/ostream:166:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong int[m[K'
+[3.066s]   166 |       operator<<([01;36m[Klong __n[m[K)
+[3.066s]       |                  [01;36m[K~~~~~^~~[m[K
+[3.066s] [01m[K/usr/include/c++/11/ostream:170:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.067s]   170 |       [01;36m[Koperator[m[K<<(unsigned long __n)
+[3.067s]       |       [01;36m[K^~~~~~~~[m[K
+[3.067s] [01m[K/usr/include/c++/11/ostream:170:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong unsigned int[m[K'
+[3.067s]   170 |       operator<<([01;36m[Kunsigned long __n[m[K)
+[3.067s]       |                  [01;36m[K~~~~~~~~~~~~~~^~~[m[K
+[3.067s] [01m[K/usr/include/c++/11/ostream:174:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(bool) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.067s]   174 |       [01;36m[Koperator[m[K<<(bool __n)
+[3.067s]       |       [01;36m[K^~~~~~~~[m[K
+[3.067s] [01m[K/usr/include/c++/11/ostream:174:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kbool[m[K'
+[3.067s]   174 |       operator<<([01;36m[Kbool __n[m[K)
+[3.067s]       |                  [01;36m[K~~~~~^~~[m[K
+[3.067s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.068s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.068s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.068s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.068s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.068s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.068s] [01m[K/usr/include/c++/11/bits/ostream.tcc:91:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(short int) [with _CharT = char; _Traits = std::char_traits<char>][m[K'
+[3.068s]    91 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.068s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.068s] [01m[K/usr/include/c++/11/bits/ostream.tcc:92:22:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kshort int[m[K'
+[3.068s]    92 |     operator<<([01;36m[Kshort __n[m[K)
+[3.068s]       |                [01;36m[K~~~~~~^~~[m[K
+[3.068s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.068s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.069s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.069s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.069s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.069s] [01m[K/usr/include/c++/11/ostream:181:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(short unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.069s]   181 |       [01;36m[Koperator[m[K<<(unsigned short __n)
+[3.069s]       |       [01;36m[K^~~~~~~~[m[K
+[3.069s] [01m[K/usr/include/c++/11/ostream:181:33:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kshort unsigned int[m[K'
+[3.069s]   181 |       operator<<([01;36m[Kunsigned short __n[m[K)
+[3.069s]       |                  [01;36m[K~~~~~~~~~~~~~~~^~~[m[K
+[3.069s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.069s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.069s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.070s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.070s] [01m[K/usr/include/c++/11/bits/ostream.tcc:105:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(int) [with _CharT = char; _Traits = std::char_traits<char>][m[K'
+[3.070s]   105 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.070s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.070s] [01m[K/usr/include/c++/11/bits/ostream.tcc:106:20:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kint[m[K'
+[3.070s]   106 |     operator<<([01;36m[Kint __n[m[K)
+[3.070s]       |                [01;36m[K~~~~^~~[m[K
+[3.070s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.071s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.071s] [01m[K/usr/include/c++/11/ostream:192:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.071s]   192 |       [01;36m[Koperator[m[K<<(unsigned int __n)
+[3.071s]       |       [01;36m[K^~~~~~~~[m[K
+[3.071s] [01m[K/usr/include/c++/11/ostream:192:31:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kunsigned int[m[K'
+[3.071s]   192 |       operator<<([01;36m[Kunsigned int __n[m[K)
+[3.071s]       |                  [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[3.071s] [01m[K/usr/include/c++/11/ostream:201:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.071s]   201 |       [01;36m[Koperator[m[K<<(long long __n)
+[3.071s]       |       [01;36m[K^~~~~~~~[m[K
+[3.071s] [01m[K/usr/include/c++/11/ostream:201:28:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong long int[m[K'
+[3.071s]   201 |       operator<<([01;36m[Klong long __n[m[K)
+[3.072s]       |                  [01;36m[K~~~~~~~~~~^~~[m[K
+[3.072s] [01m[K/usr/include/c++/11/ostream:205:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.072s]   205 |       [01;36m[Koperator[m[K<<(unsigned long long __n)
+[3.072s]       |       [01;36m[K^~~~~~~~[m[K
+[3.072s] [01m[K/usr/include/c++/11/ostream:205:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong long unsigned int[m[K'
+[3.072s]   205 |       operator<<([01;36m[Kunsigned long long __n[m[K)
+[3.072s]       |                  [01;36m[K~~~~~~~~~~~~~~~~~~~^~~[m[K
+[3.072s] [01m[K/usr/include/c++/11/ostream:220:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.072s]   220 |       [01;36m[Koperator[m[K<<(double __f)
+[3.072s]       |       [01;36m[K^~~~~~~~[m[K
+[3.072s] [01m[K/usr/include/c++/11/ostream:220:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kdouble[m[K'
+[3.072s]   220 |       operator<<([01;36m[Kdouble __f[m[K)
+[3.072s]       |                  [01;36m[K~~~~~~~^~~[m[K
+[3.072s] [01m[K/usr/include/c++/11/ostream:224:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(float) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.073s]   224 |       [01;36m[Koperator[m[K<<(float __f)
+[3.073s]       |       [01;36m[K^~~~~~~~[m[K
+[3.073s] [01m[K/usr/include/c++/11/ostream:224:24:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kfloat[m[K'
+[3.073s]   224 |       operator<<([01;36m[Kfloat __f[m[K)
+[3.073s]       |                  [01;36m[K~~~~~~^~~[m[K
+[3.073s] [01m[K/usr/include/c++/11/ostream:232:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.073s]   232 |       [01;36m[Koperator[m[K<<(long double __f)
+[3.073s]       |       [01;36m[K^~~~~~~~[m[K
+[3.073s] [01m[K/usr/include/c++/11/ostream:232:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong double[m[K'
+[3.073s]   232 |       operator<<([01;36m[Klong double __f[m[K)
+[3.073s]       |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[3.073s] [01m[K/usr/include/c++/11/ostream:245:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(const void*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.073s]   245 |       [01;36m[Koperator[m[K<<(const void* __p)
+[3.073s]       |       [01;36m[K^~~~~~~~[m[K
+[3.073s] [01m[K/usr/include/c++/11/ostream:245:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kconst void*[m[K'
+[3.074s]   245 |       operator<<([01;36m[Kconst void* __p[m[K)
+[3.074s]       |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[3.074s] [01m[K/usr/include/c++/11/ostream:250:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::nullptr_t) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>; std::nullptr_t = std::nullptr_t][m[K'
+[3.074s]   250 |       [01;36m[Koperator[m[K<<(nullptr_t)
+[3.074s]       |       [01;36m[K^~~~~~~~[m[K
+[3.074s] [01m[K/usr/include/c++/11/ostream:250:18:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::nullptr_t[m[K'
+[3.074s]   250 |       operator<<([01;36m[Knullptr_t[m[K)
+[3.074s]       |                  [01;36m[K^~~~~~~~~[m[K
+[3.074s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.074s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.075s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.075s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.075s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.075s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.075s] [01m[K/usr/include/c++/11/bits/ostream.tcc:119:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__streambuf_type*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__streambuf_type = std::basic_streambuf<char>][m[K'
+[3.075s]   119 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.075s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.075s] [01m[K/usr/include/c++/11/bits/ostream.tcc:120:34:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__streambuf_type*[m[K' {aka '[01m[Kstd::basic_streambuf<char>*[m[K'}
+[3.075s]   120 |     operator<<([01;36m[K__streambuf_type* __sbin[m[K)
+[3.075s]       |                [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.075s] In file included from [01m[K/usr/include/c++/11/bits/basic_string.h:48[m[K,
+[3.075s]                  from [01m[K/usr/include/c++/11/string:55[m[K,
+[3.075s]                  from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+[3.075s]                  from [01m[K/usr/include/c++/11/system_error:41[m[K,
+[3.075s]                  from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.075s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.076s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.076s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.076s] [01m[K/usr/include/c++/11/string_view:667:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::basic_string_view<_CharT, _Traits>)[m[K'
+[3.076s]   667 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+[3.076s]       |     [01;36m[K^~~~~~~~[m[K
+[3.076s] [01m[K/usr/include/c++/11/string_view:667:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.076s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::basic_string_view<_CharT, _Traits>[m[K' and '[01m[Kvoid[m[K'
+[3.076s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.076s]       |                                                                [01;36m[K^[m[K
+[3.076s] In file included from [01m[K/usr/include/c++/11/string:55[m[K,
+[3.076s]                  from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+[3.077s]                  from [01m[K/usr/include/c++/11/system_error:41[m[K,
+[3.077s]                  from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.077s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.077s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.077s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.078s] [01m[K/usr/include/c++/11/bits/basic_string.h:6531:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits, class _Alloc> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)[m[K'
+[3.078s]  6531 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+[3.078s]       |     [01;36m[K^~~~~~~~[m[K
+[3.078s] [01m[K/usr/include/c++/11/bits/basic_string.h:6531:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.078s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Allocator>[m[K' and '[01m[Kvoid[m[K'
+[3.078s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.078s]       |                                                                [01;36m[K^[m[K
+[3.078s] In file included from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.078s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.078s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.078s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.078s] [01m[K/usr/include/c++/11/system_error:279:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::error_code&)[m[K'
+[3.078s]   279 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, const error_code& __e)
+[3.078s]       |     [01;36m[K^~~~~~~~[m[K
+[3.078s] [01m[K/usr/include/c++/11/system_error:279:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.078s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst std::error_code&[m[K'
+[3.079s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.079s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.079s] In file included from [01m[K/usr/include/c++/11/condition_variable:43[m[K,
+[3.079s]                  from [01m[K/usr/include/c++/11/future:39[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.079s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.079s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Ch, class _Tr, class _Tp, __gnu_cxx::_Lock_policy _Lp> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__shared_ptr<_Tp, _Lp>&)[m[K'
+[3.079s]    70 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_Ch, _Tr>& __os,
+[3.079s]       |     [01;36m[K^~~~~~~~[m[K
+[3.079s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.079s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst std::__shared_ptr<_Tp, _Lp>[m[K' and '[01m[Kvoid[m[K'
+[3.079s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.079s]       |                                                                [01;36m[K^[m[K
+[3.079s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:22[m[K,
+[3.080s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.080s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.080s] [01m[K/usr/include/c++/11/thread:92:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::thread::id)[m[K'
+[3.080s]    92 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, thread::id __id)
+[3.080s]       |     [01;36m[K^~~~~~~~[m[K
+[3.080s] [01m[K/usr/include/c++/11/thread:92:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.080s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::thread::id[m[K'
+[3.080s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.080s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.080s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.080s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.080s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.080s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.081s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.081s] [01m[K/usr/include/c++/11/ostream:513:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, _CharT)[m[K'
+[3.081s]   513 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, _CharT __c)
+[3.081s]       |     [01;36m[K^~~~~~~~[m[K
+[3.081s] [01m[K/usr/include/c++/11/ostream:513:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.081s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  deduced conflicting types for parameter '[01m[K_CharT[m[K' ('[01m[Kchar[m[K' and '[01m[Kvoid[m[K')
+[3.081s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.081s]       |                                                                [01;36m[K^[m[K
+[3.081s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.081s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.081s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.081s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.081s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.082s] [01m[K/usr/include/c++/11/ostream:518:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, char)[m[K'
+[3.082s]   518 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, char __c)
+[3.082s]       |     [01;36m[K^~~~~~~~[m[K
+[3.082s] [01m[K/usr/include/c++/11/ostream:518:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.082s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kchar[m[K'
+[3.082s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.082s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.082s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.082s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.082s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.082s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.082s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.082s] [01m[K/usr/include/c++/11/ostream:524:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, char)[m[K'
+[3.083s]   524 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, char __c)
+[3.083s]       |     [01;36m[K^~~~~~~~[m[K
+[3.083s] [01m[K/usr/include/c++/11/ostream:524:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.083s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kchar[m[K'
+[3.083s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.083s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.083s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.083s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.083s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.083s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.083s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.083s] [01m[K/usr/include/c++/11/ostream:530:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, signed char)[m[K'
+[3.083s]   530 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, signed char __c)
+[3.084s]       |     [01;36m[K^~~~~~~~[m[K
+[3.084s] [01m[K/usr/include/c++/11/ostream:530:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.084s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Ksigned char[m[K'
+[3.084s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.084s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.084s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.084s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.084s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.084s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.085s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.085s] [01m[K/usr/include/c++/11/ostream:535:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, unsigned char)[m[K'
+[3.085s]   535 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, unsigned char __c)
+[3.085s]       |     [01;36m[K^~~~~~~~[m[K
+[3.085s] [01m[K/usr/include/c++/11/ostream:535:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.085s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kunsigned char[m[K'
+[3.085s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.085s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.085s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.086s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.086s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.086s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.086s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.086s] [01m[K/usr/include/c++/11/ostream:594:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const _CharT*)[m[K'
+[3.086s]   594 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const _CharT* __s)
+[3.086s]       |     [01;36m[K^~~~~~~~[m[K
+[3.086s] [01m[K/usr/include/c++/11/ostream:594:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.086s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst _CharT*[m[K' and '[01m[Kvoid[m[K'
+[3.086s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.087s]       |                                                                [01;36m[K^[m[K
+[3.087s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.087s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.087s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.087s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.087s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.087s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.087s] [01m[K/usr/include/c++/11/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const char*)[m[K'
+[3.087s]   321 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const char* __s)
+[3.087s]       |     [01;36m[K^~~~~~~~[m[K
+[3.087s] [01m[K/usr/include/c++/11/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.088s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst char*[m[K'
+[3.088s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.088s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.088s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.088s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.088s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.088s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.088s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.088s] [01m[K/usr/include/c++/11/ostream:611:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const char*)[m[K'
+[3.088s]   611 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const char* __s)
+[3.088s]       |     [01;36m[K^~~~~~~~[m[K
+[3.088s] [01m[K/usr/include/c++/11/ostream:611:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.088s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst char*[m[K'
+[3.089s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.089s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.089s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.089s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.089s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.089s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.089s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.089s] [01m[K/usr/include/c++/11/ostream:624:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const signed char*)[m[K'
+[3.089s]   624 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const signed char* __s)
+[3.089s]       |     [01;36m[K^~~~~~~~[m[K
+[3.089s] [01m[K/usr/include/c++/11/ostream:624:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.089s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst signed char*[m[K'
+[3.089s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.089s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.089s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.089s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.090s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.090s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.090s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.090s] [01m[K/usr/include/c++/11/ostream:629:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const unsigned char*)[m[K'
+[3.090s]   629 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const unsigned char* __s)
+[3.090s]       |     [01;36m[K^~~~~~~~[m[K
+[3.090s] [01m[K/usr/include/c++/11/ostream:629:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.090s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst unsigned char*[m[K'
+[3.090s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.090s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.090s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.090s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.090s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.090s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.091s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.091s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::operator<<(_Ostream&&, const _Tp&)[m[K'
+[3.091s]   750 |     [01;36m[Koperator[m[K<<(_Ostream&& __os, const _Tp& __x)
+[3.091s]       |     [01;36m[K^~~~~~~~[m[K
+[3.091s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.091s] /usr/include/c++/11/ostream: In substitution of '[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::operator<<(_Ostream&&, const _Tp&) [with _Ostream = std::basic_ostream<char>&; _Tp = void][m[K':
+[3.091s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K   required from here
+[3.091s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;31m[Kerror: [m[Kno type named '[01m[Ktype[m[K' in '[01m[Kstruct std::enable_if<false, void>[m[K'
+[3.091s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.091s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.091s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.091s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.092s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.092s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.092s] [01m[K/usr/include/c++/11/iomanip:79:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Resetiosflags)[m[K'
+[3.092s]    79 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Resetiosflags __f)
+[3.093s]       |     [01;36m[K^~~~~~~~[m[K
+[3.093s] [01m[K/usr/include/c++/11/iomanip:79:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.093s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Resetiosflags[m[K'
+[3.093s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.093s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.093s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.093s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.093s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.093s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.094s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.094s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.094s] [01m[K/usr/include/c++/11/iomanip:109:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setiosflags)[m[K'
+[3.094s]   109 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setiosflags __f)
+[3.094s]       |     [01;36m[K^~~~~~~~[m[K
+[3.094s] [01m[K/usr/include/c++/11/iomanip:109:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.094s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setiosflags[m[K'
+[3.094s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.094s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.094s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.094s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.094s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.095s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.095s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.095s] [01m[K/usr/include/c++/11/iomanip:143:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setbase)[m[K'
+[3.095s]   143 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setbase __f)
+[3.095s]       |     [01;36m[K^~~~~~~~[m[K
+[3.095s] [01m[K/usr/include/c++/11/iomanip:143:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.096s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setbase[m[K'
+[3.096s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.096s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.096s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.096s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.096s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.096s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.097s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.097s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.097s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.097s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.097s] [01m[K/usr/include/c++/11/iomanip:178:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setfill<_CharT>)[m[K'
+[3.097s]   178 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setfill<_CharT> __f)
+[3.097s]       |     [01;36m[K^~~~~~~~[m[K
+[3.097s] [01m[K/usr/include/c++/11/iomanip:178:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.097s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Setfill<_CharT>[m[K' and '[01m[Kvoid[m[K'
+[3.097s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.097s]       |                                                                [01;36m[K^[m[K
+[3.097s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.097s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.097s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.097s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.097s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.098s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.098s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.098s] [01m[K/usr/include/c++/11/iomanip:208:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setprecision)[m[K'
+[3.098s]   208 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setprecision __f)
+[3.099s]       |     [01;36m[K^~~~~~~~[m[K
+[3.099s] [01m[K/usr/include/c++/11/iomanip:208:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.099s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setprecision[m[K'
+[3.099s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.099s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.099s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.099s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.099s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.099s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.099s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.099s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.099s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.100s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.100s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.100s] [01m[K/usr/include/c++/11/iomanip:238:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setw)[m[K'
+[3.100s]   238 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setw __f)
+[3.100s]       |     [01;36m[K^~~~~~~~[m[K
+[3.101s] [01m[K/usr/include/c++/11/iomanip:238:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.101s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:63:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::predict_obstacle()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setw[m[K'
+[3.101s]   481 |       std::cout << "Obstacle prediction: " << [01;36m[Kpredict_obstacle()[m[K << std::endl;
+[3.101s]       |                                               [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+[3.101s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.101s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.101s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.101s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.101s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.102s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.103s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.103s] [01m[K/usr/include/c++/11/iomanip:311:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits, class _MoneyT> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_money<_MoneyT>)[m[K'
+[3.103s]   311 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_money<_MoneyT> __f)
+[3.103s]       |     [01;36m[K^~~~~~~~[m[K
+[3.103s] [01m[K/usr/include/c++/11/iomanip:311:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.103s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Put_money<_MoneyT>[m[K' and '[01m[Kvoid[m[K'
+[3.103s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.103s]       |                                                                [01;36m[K^[m[K
+[3.103s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.104s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.104s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.104s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.105s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.105s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.105s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.105s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.105s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.105s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.105s] [01m[K/usr/include/c++/11/iomanip:363:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_time<_CharT>)[m[K'
+[3.105s]   363 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_time<_CharT> __f)
+[3.105s]       |     [01;36m[K^~~~~~~~[m[K
+[3.106s] [01m[K/usr/include/c++/11/iomanip:363:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.106s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:481:64:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Put_time<_CharT>[m[K' and '[01m[Kvoid[m[K'
+[3.106s]   481 |       std::cout << "Obstacle prediction: " << predict_obstacle([01;36m[K)[m[K << std::endl;
+[3.106s]       |                                                                [01;36m[K^[m[K
+[3.106s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:42:[m[K [01;31m[Kerror: [m[Kno match for '[01m[Koperator<<[m[K' (operand types are '[01m[Kstd::basic_ostream<char>[m[K' and '[01m[Kvoid[m[K')
+[3.106s]   482 |       [32m[Kstd::cout << "Direction tracking:"[m[K [01;31m[K<<[m[K [34m[Kperform_direction_tracking()[m[K
+[3.106s]       |       [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K [01;31m[K^~[m[K [34m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.106s]       |                 [32m[K|[m[K                                                     [34m[K|[m[K
+[3.106s]       |                 [32m[Kstd::basic_ostream<char>[m[K                              [34m[Kvoid[m[K
+[3.107s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.107s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.107s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.108s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.108s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.108s] [01m[K/usr/include/c++/11/ostream:108:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ostream_type& (*)(std::basic_ostream<_CharT, _Traits>::__ostream_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.108s]   108 |       [01;36m[Koperator[m[K<<(__ostream_type& (*__pf)(__ostream_type&))
+[3.108s]       |       [01;36m[K^~~~~~~~[m[K
+[3.108s] [01m[K/usr/include/c++/11/ostream:108:36:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__ostream_type& (*)(std::basic_ostream<char>::__ostream_type&)[m[K' {aka '[01m[Kstd::basic_ostream<char>& (*)(std::basic_ostream<char>&)[m[K'}
+[3.108s]   108 |       operator<<([01;36m[K__ostream_type& (*__pf)(__ostream_type&)[m[K)
+[3.108s]       |                  [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.109s] [01m[K/usr/include/c++/11/ostream:117:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ios_type& (*)(std::basic_ostream<_CharT, _Traits>::__ios_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>; std::basic_ostream<_CharT, _Traits>::__ios_type = std::basic_ios<char>][m[K'
+[3.109s]   117 |       [01;36m[Koperator[m[K<<(__ios_type& (*__pf)(__ios_type&))
+[3.109s]       |       [01;36m[K^~~~~~~~[m[K
+[3.109s] [01m[K/usr/include/c++/11/ostream:117:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__ios_type& (*)(std::basic_ostream<char>::__ios_type&)[m[K' {aka '[01m[Kstd::basic_ios<char>& (*)(std::basic_ios<char>&)[m[K'}
+[3.109s]   117 |       operator<<([01;36m[K__ios_type& (*__pf)(__ios_type&)[m[K)
+[3.109s]       |                  [01;36m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[3.109s] [01m[K/usr/include/c++/11/ostream:127:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::ios_base& (*)(std::ios_base&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.109s]   127 |       [01;36m[Koperator[m[K<<(ios_base& (*__pf) (ios_base&))
+[3.109s]       |       [01;36m[K^~~~~~~~[m[K
+[3.110s] [01m[K/usr/include/c++/11/ostream:127:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::ios_base& (*)(std::ios_base&)[m[K'
+[3.110s]   127 |       operator<<([01;36m[Kios_base& (*__pf) (ios_base&)[m[K)
+[3.110s]       |                  [01;36m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.110s] [01m[K/usr/include/c++/11/ostream:166:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.110s]   166 |       [01;36m[Koperator[m[K<<(long __n)
+[3.110s]       |       [01;36m[K^~~~~~~~[m[K
+[3.111s] [01m[K/usr/include/c++/11/ostream:166:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong int[m[K'
+[3.111s]   166 |       operator<<([01;36m[Klong __n[m[K)
+[3.111s]       |                  [01;36m[K~~~~~^~~[m[K
+[3.111s] [01m[K/usr/include/c++/11/ostream:170:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.111s]   170 |       [01;36m[Koperator[m[K<<(unsigned long __n)
+[3.111s]       |       [01;36m[K^~~~~~~~[m[K
+[3.111s] [01m[K/usr/include/c++/11/ostream:170:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong unsigned int[m[K'
+[3.111s]   170 |       operator<<([01;36m[Kunsigned long __n[m[K)
+[3.111s]       |                  [01;36m[K~~~~~~~~~~~~~~^~~[m[K
+[3.111s] [01m[K/usr/include/c++/11/ostream:174:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(bool) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.112s]   174 |       [01;36m[Koperator[m[K<<(bool __n)
+[3.112s]       |       [01;36m[K^~~~~~~~[m[K
+[3.112s] [01m[K/usr/include/c++/11/ostream:174:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kbool[m[K'
+[3.112s]   174 |       operator<<([01;36m[Kbool __n[m[K)
+[3.112s]       |                  [01;36m[K~~~~~^~~[m[K
+[3.112s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.112s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.113s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.113s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.113s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.113s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.113s] [01m[K/usr/include/c++/11/bits/ostream.tcc:91:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(short int) [with _CharT = char; _Traits = std::char_traits<char>][m[K'
+[3.113s]    91 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.113s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.113s] [01m[K/usr/include/c++/11/bits/ostream.tcc:92:22:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kshort int[m[K'
+[3.113s]    92 |     operator<<([01;36m[Kshort __n[m[K)
+[3.114s]       |                [01;36m[K~~~~~~^~~[m[K
+[3.114s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.114s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.114s] [01m[K/usr/include/c++/11/ostream:181:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(short unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.114s]   181 |       [01;36m[Koperator[m[K<<(unsigned short __n)
+[3.114s]       |       [01;36m[K^~~~~~~~[m[K
+[3.115s] [01m[K/usr/include/c++/11/ostream:181:33:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kshort unsigned int[m[K'
+[3.115s]   181 |       operator<<([01;36m[Kunsigned short __n[m[K)
+[3.115s]       |                  [01;36m[K~~~~~~~~~~~~~~~^~~[m[K
+[3.115s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.115s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.115s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.115s] [01m[K/usr/include/c++/11/bits/ostream.tcc:105:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(int) [with _CharT = char; _Traits = std::char_traits<char>][m[K'
+[3.115s]   105 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.115s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.116s] [01m[K/usr/include/c++/11/bits/ostream.tcc:106:20:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kint[m[K'
+[3.116s]   106 |     operator<<([01;36m[Kint __n[m[K)
+[3.116s]       |                [01;36m[K~~~~^~~[m[K
+[3.116s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.116s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.116s] [01m[K/usr/include/c++/11/ostream:192:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.117s]   192 |       [01;36m[Koperator[m[K<<(unsigned int __n)
+[3.117s]       |       [01;36m[K^~~~~~~~[m[K
+[3.117s] [01m[K/usr/include/c++/11/ostream:192:31:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kunsigned int[m[K'
+[3.117s]   192 |       operator<<([01;36m[Kunsigned int __n[m[K)
+[3.117s]       |                  [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[3.117s] [01m[K/usr/include/c++/11/ostream:201:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.117s]   201 |       [01;36m[Koperator[m[K<<(long long __n)
+[3.117s]       |       [01;36m[K^~~~~~~~[m[K
+[3.117s] [01m[K/usr/include/c++/11/ostream:201:28:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong long int[m[K'
+[3.118s]   201 |       operator<<([01;36m[Klong long __n[m[K)
+[3.118s]       |                  [01;36m[K~~~~~~~~~~^~~[m[K
+[3.118s] [01m[K/usr/include/c++/11/ostream:205:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.118s]   205 |       [01;36m[Koperator[m[K<<(unsigned long long __n)
+[3.118s]       |       [01;36m[K^~~~~~~~[m[K
+[3.118s] [01m[K/usr/include/c++/11/ostream:205:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong long unsigned int[m[K'
+[3.118s]   205 |       operator<<([01;36m[Kunsigned long long __n[m[K)
+[3.118s]       |                  [01;36m[K~~~~~~~~~~~~~~~~~~~^~~[m[K
+[3.118s] [01m[K/usr/include/c++/11/ostream:220:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.119s]   220 |       [01;36m[Koperator[m[K<<(double __f)
+[3.119s]       |       [01;36m[K^~~~~~~~[m[K
+[3.119s] [01m[K/usr/include/c++/11/ostream:220:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kdouble[m[K'
+[3.119s]   220 |       operator<<([01;36m[Kdouble __f[m[K)
+[3.119s]       |                  [01;36m[K~~~~~~~^~~[m[K
+[3.119s] [01m[K/usr/include/c++/11/ostream:224:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(float) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.119s]   224 |       [01;36m[Koperator[m[K<<(float __f)
+[3.119s]       |       [01;36m[K^~~~~~~~[m[K
+[3.120s] [01m[K/usr/include/c++/11/ostream:224:24:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kfloat[m[K'
+[3.120s]   224 |       operator<<([01;36m[Kfloat __f[m[K)
+[3.120s]       |                  [01;36m[K~~~~~~^~~[m[K
+[3.120s] [01m[K/usr/include/c++/11/ostream:232:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.120s]   232 |       [01;36m[Koperator[m[K<<(long double __f)
+[3.120s]       |       [01;36m[K^~~~~~~~[m[K
+[3.120s] [01m[K/usr/include/c++/11/ostream:232:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Klong double[m[K'
+[3.120s]   232 |       operator<<([01;36m[Klong double __f[m[K)
+[3.120s]       |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[3.121s] [01m[K/usr/include/c++/11/ostream:245:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(const void*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K'
+[3.121s]   245 |       [01;36m[Koperator[m[K<<(const void* __p)
+[3.121s]       |       [01;36m[K^~~~~~~~[m[K
+[3.121s] [01m[K/usr/include/c++/11/ostream:245:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kconst void*[m[K'
+[3.121s]   245 |       operator<<([01;36m[Kconst void* __p[m[K)
+[3.121s]       |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[3.121s] [01m[K/usr/include/c++/11/ostream:250:7:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::nullptr_t) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>; std::nullptr_t = std::nullptr_t][m[K'
+[3.121s]   250 |       [01;36m[Koperator[m[K<<(nullptr_t)
+[3.121s]       |       [01;36m[K^~~~~~~~[m[K
+[3.121s] [01m[K/usr/include/c++/11/ostream:250:18:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::nullptr_t[m[K'
+[3.121s]   250 |       operator<<([01;36m[Knullptr_t[m[K)
+[3.121s]       |                  [01;36m[K^~~~~~~~~[m[K
+[3.122s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.122s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.122s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.122s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.122s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.122s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.122s] [01m[K/usr/include/c++/11/bits/ostream.tcc:119:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__streambuf_type*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__streambuf_type = std::basic_streambuf<char>][m[K'
+[3.123s]   119 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+[3.123s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.123s] [01m[K/usr/include/c++/11/bits/ostream.tcc:120:34:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from '[01m[Kvoid[m[K' to '[01m[Kstd::basic_ostream<char>::__streambuf_type*[m[K' {aka '[01m[Kstd::basic_streambuf<char>*[m[K'}
+[3.123s]   120 |     operator<<([01;36m[K__streambuf_type* __sbin[m[K)
+[3.123s]       |                [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.123s] In file included from [01m[K/usr/include/c++/11/bits/basic_string.h:48[m[K,
+[3.123s]                  from [01m[K/usr/include/c++/11/string:55[m[K,
+[3.123s]                  from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+[3.123s]                  from [01m[K/usr/include/c++/11/system_error:41[m[K,
+[3.123s]                  from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.123s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.123s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.124s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.124s] [01m[K/usr/include/c++/11/string_view:667:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::basic_string_view<_CharT, _Traits>)[m[K'
+[3.124s]   667 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+[3.124s]       |     [01;36m[K^~~~~~~~[m[K
+[3.124s] [01m[K/usr/include/c++/11/string_view:667:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.124s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::basic_string_view<_CharT, _Traits>[m[K' and '[01m[Kvoid[m[K'
+[3.124s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.124s]       |                                                                        [01;36m[K^[m[K
+[3.124s] In file included from [01m[K/usr/include/c++/11/string:55[m[K,
+[3.124s]                  from [01m[K/usr/include/c++/11/stdexcept:39[m[K,
+[3.125s]                  from [01m[K/usr/include/c++/11/system_error:41[m[K,
+[3.125s]                  from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.125s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.125s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.125s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.125s] [01m[K/usr/include/c++/11/bits/basic_string.h:6531:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits, class _Alloc> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)[m[K'
+[3.125s]  6531 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+[3.125s]       |     [01;36m[K^~~~~~~~[m[K
+[3.125s] [01m[K/usr/include/c++/11/bits/basic_string.h:6531:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.125s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Allocator>[m[K' and '[01m[Kvoid[m[K'
+[3.126s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.126s]       |                                                                        [01;36m[K^[m[K
+[3.126s] In file included from [01m[K/usr/include/c++/11/mutex:42[m[K,
+[3.126s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[3.126s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.126s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.126s] [01m[K/usr/include/c++/11/system_error:279:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::error_code&)[m[K'
+[3.126s]   279 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, const error_code& __e)
+[3.126s]       |     [01;36m[K^~~~~~~~[m[K
+[3.126s] [01m[K/usr/include/c++/11/system_error:279:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.126s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst std::error_code&[m[K'
+[3.127s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.127s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.127s] In file included from [01m[K/usr/include/c++/11/condition_variable:43[m[K,
+[3.127s]                  from [01m[K/usr/include/c++/11/future:39[m[K,
+[3.127s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[3.127s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.127s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Ch, class _Tr, class _Tp, __gnu_cxx::_Lock_policy _Lp> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__shared_ptr<_Tp, _Lp>&)[m[K'
+[3.127s]    70 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_Ch, _Tr>& __os,
+[3.127s]       |     [01;36m[K^~~~~~~~[m[K
+[3.128s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:70:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.128s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst std::__shared_ptr<_Tp, _Lp>[m[K' and '[01m[Kvoid[m[K'
+[3.128s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.128s]       |                                                                        [01;36m[K^[m[K
+[3.128s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:22[m[K,
+[3.128s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.128s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.128s] [01m[K/usr/include/c++/11/thread:92:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::thread::id)[m[K'
+[3.128s]    92 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, thread::id __id)
+[3.128s]       |     [01;36m[K^~~~~~~~[m[K
+[3.129s] [01m[K/usr/include/c++/11/thread:92:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.129s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::thread::id[m[K'
+[3.129s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.129s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.129s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.129s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.129s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.129s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.129s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.129s] [01m[K/usr/include/c++/11/ostream:513:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, _CharT)[m[K'
+[3.130s]   513 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, _CharT __c)
+[3.130s]       |     [01;36m[K^~~~~~~~[m[K
+[3.130s] [01m[K/usr/include/c++/11/ostream:513:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.130s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  deduced conflicting types for parameter '[01m[K_CharT[m[K' ('[01m[Kchar[m[K' and '[01m[Kvoid[m[K')
+[3.130s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.130s]       |                                                                        [01;36m[K^[m[K
+[3.130s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.130s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.130s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.130s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.130s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.131s] [01m[K/usr/include/c++/11/ostream:518:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, char)[m[K'
+[3.131s]   518 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, char __c)
+[3.131s]       |     [01;36m[K^~~~~~~~[m[K
+[3.131s] [01m[K/usr/include/c++/11/ostream:518:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.131s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kchar[m[K'
+[3.131s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.131s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.131s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.131s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.131s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.132s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.132s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.132s] [01m[K/usr/include/c++/11/ostream:524:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, char)[m[K'
+[3.132s]   524 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, char __c)
+[3.132s]       |     [01;36m[K^~~~~~~~[m[K
+[3.132s] [01m[K/usr/include/c++/11/ostream:524:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.132s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kchar[m[K'
+[3.132s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.132s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.133s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.133s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.133s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.133s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.133s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.133s] [01m[K/usr/include/c++/11/ostream:530:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, signed char)[m[K'
+[3.133s]   530 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, signed char __c)
+[3.133s]       |     [01;36m[K^~~~~~~~[m[K
+[3.133s] [01m[K/usr/include/c++/11/ostream:530:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.133s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Ksigned char[m[K'
+[3.134s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.134s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.134s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.134s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.134s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.134s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.134s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.134s] [01m[K/usr/include/c++/11/ostream:535:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, unsigned char)[m[K'
+[3.134s]   535 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, unsigned char __c)
+[3.135s]       |     [01;36m[K^~~~~~~~[m[K
+[3.135s] [01m[K/usr/include/c++/11/ostream:535:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.135s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kunsigned char[m[K'
+[3.135s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.135s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.135s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.135s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.135s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.135s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.136s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.136s] [01m[K/usr/include/c++/11/ostream:594:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const _CharT*)[m[K'
+[3.136s]   594 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const _CharT* __s)
+[3.136s]       |     [01;36m[K^~~~~~~~[m[K
+[3.136s] [01m[K/usr/include/c++/11/ostream:594:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.136s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kconst _CharT*[m[K' and '[01m[Kvoid[m[K'
+[3.136s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.136s]       |                                                                        [01;36m[K^[m[K
+[3.136s] In file included from [01m[K/usr/include/c++/11/ostream:829[m[K,
+[3.137s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.137s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.137s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.138s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.138s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.138s] [01m[K/usr/include/c++/11/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const char*)[m[K'
+[3.138s]   321 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const char* __s)
+[3.138s]       |     [01;36m[K^~~~~~~~[m[K
+[3.138s] [01m[K/usr/include/c++/11/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.138s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst char*[m[K'
+[3.138s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.138s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.138s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.138s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.138s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.138s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.138s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.139s] [01m[K/usr/include/c++/11/ostream:611:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const char*)[m[K'
+[3.139s]   611 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const char* __s)
+[3.139s]       |     [01;36m[K^~~~~~~~[m[K
+[3.139s] [01m[K/usr/include/c++/11/ostream:611:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.139s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst char*[m[K'
+[3.139s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.139s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.139s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.139s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.139s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.139s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.139s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.139s] [01m[K/usr/include/c++/11/ostream:624:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const signed char*)[m[K'
+[3.139s]   624 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const signed char* __s)
+[3.139s]       |     [01;36m[K^~~~~~~~[m[K
+[3.139s] [01m[K/usr/include/c++/11/ostream:624:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.140s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst signed char*[m[K'
+[3.140s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.140s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.140s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.140s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.140s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.140s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.140s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.140s] [01m[K/usr/include/c++/11/ostream:629:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const unsigned char*)[m[K'
+[3.140s]   629 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const unsigned char* __s)
+[3.140s]       |     [01;36m[K^~~~~~~~[m[K
+[3.140s] [01m[K/usr/include/c++/11/ostream:629:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.141s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kconst unsigned char*[m[K'
+[3.141s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.141s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.141s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[3.141s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22[m[K,
+[3.141s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.141s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.141s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.141s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::operator<<(_Ostream&&, const _Tp&)[m[K'
+[3.141s]   750 |     [01;36m[Koperator[m[K<<(_Ostream&& __os, const _Tp& __x)
+[3.141s]       |     [01;36m[K^~~~~~~~[m[K
+[3.141s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.141s] /usr/include/c++/11/ostream: In substitution of '[01m[Ktemplate<class _Ostream, class _Tp> _Ostream&& std::operator<<(_Ostream&&, const _Tp&) [with _Ostream = std::basic_ostream<char>&; _Tp = void][m[K':
+[3.142s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K   required from here
+[3.142s] [01m[K/usr/include/c++/11/ostream:750:5:[m[K [01;31m[Kerror: [m[Kno type named '[01m[Ktype[m[K' in '[01m[Kstruct std::enable_if<false, void>[m[K'
+[3.142s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.142s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.142s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.142s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.143s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.143s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.143s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.143s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.143s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.143s] [01m[K/usr/include/c++/11/iomanip:79:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Resetiosflags)[m[K'
+[3.143s]    79 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Resetiosflags __f)
+[3.143s]       |     [01;36m[K^~~~~~~~[m[K
+[3.143s] [01m[K/usr/include/c++/11/iomanip:79:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.143s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Resetiosflags[m[K'
+[3.143s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.143s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.143s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.144s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.144s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.145s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.145s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.145s] [01m[K/usr/include/c++/11/iomanip:109:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setiosflags)[m[K'
+[3.145s]   109 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setiosflags __f)
+[3.145s]       |     [01;36m[K^~~~~~~~[m[K
+[3.145s] [01m[K/usr/include/c++/11/iomanip:109:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.145s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setiosflags[m[K'
+[3.145s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.145s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.145s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.145s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.145s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.145s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.145s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.146s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.146s] [01m[K/usr/include/c++/11/iomanip:143:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setbase)[m[K'
+[3.146s]   143 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setbase __f)
+[3.147s]       |     [01;36m[K^~~~~~~~[m[K
+[3.147s] [01m[K/usr/include/c++/11/iomanip:143:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.147s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setbase[m[K'
+[3.147s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.147s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.147s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.147s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.147s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.148s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.148s] [01m[K/usr/include/c++/11/iomanip:178:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setfill<_CharT>)[m[K'
+[3.148s]   178 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setfill<_CharT> __f)
+[3.148s]       |     [01;36m[K^~~~~~~~[m[K
+[3.148s] [01m[K/usr/include/c++/11/iomanip:178:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.149s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Setfill<_CharT>[m[K' and '[01m[Kvoid[m[K'
+[3.149s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.149s]       |                                                                        [01;36m[K^[m[K
+[3.149s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.149s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.149s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.150s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.150s] [01m[K/usr/include/c++/11/iomanip:208:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setprecision)[m[K'
+[3.150s]   208 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setprecision __f)
+[3.150s]       |     [01;36m[K^~~~~~~~[m[K
+[3.150s] [01m[K/usr/include/c++/11/iomanip:208:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.150s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setprecision[m[K'
+[3.150s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.150s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.151s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.151s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.151s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.151s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.152s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.152s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.152s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.152s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.152s] [01m[K/usr/include/c++/11/iomanip:238:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setw)[m[K'
+[3.152s]   238 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setw __f)
+[3.152s]       |     [01;36m[K^~~~~~~~[m[K
+[3.153s] [01m[K/usr/include/c++/11/iomanip:238:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.153s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:71:[m[K [01;36m[Knote: [m[K  cannot convert '[01m[K((RobotControl*)this)->RobotControl::perform_direction_tracking()[m[K' (type '[01m[Kvoid[m[K') to type '[01m[Kstd::_Setw[m[K'
+[3.153s]   482 |       std::cout << "Direction tracking:" << [01;36m[Kperform_direction_tracking()[m[K
+[3.153s]       |                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.153s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.153s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.153s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.153s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.154s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.154s] [01m[K/usr/include/c++/11/iomanip:311:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits, class _MoneyT> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_money<_MoneyT>)[m[K'
+[3.154s]   311 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_money<_MoneyT> __f)
+[3.154s]       |     [01;36m[K^~~~~~~~[m[K
+[3.154s] [01m[K/usr/include/c++/11/iomanip:311:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.154s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Put_money<_MoneyT>[m[K' and '[01m[Kvoid[m[K'
+[3.154s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.154s]       |                                                                        [01;36m[K^[m[K
+[3.154s] In file included from [01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:19[m[K,
+[3.154s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+[3.155s]                  from [01m[K/home/simulations/ros2_sims_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.155s]                  from [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:3[m[K:
+[3.155s] [01m[K/usr/include/c++/11/iomanip:363:5:[m[K [01;36m[Knote: [m[Kcandidate: '[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_time<_CharT>)[m[K'
+[3.155s]   363 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_time<_CharT> __f)
+[3.156s]       |     [01;36m[K^~~~~~~~[m[K
+[3.156s] [01m[K/usr/include/c++/11/iomanip:363:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.156s] [01m[K/home/user/ros2_ws/src/cpp_basics_project/src/robot_control_classed.cpp:482:72:[m[K [01;36m[Knote: [m[K  mismatched types '[01m[Kstd::_Put_time<_CharT>[m[K' and '[01m[Kvoid[m[K'
+[3.156s]   482 |       std::cout << "Direction tracking:" << perform_direction_tracking([01;36m[K)[m[K
+[3.156s]       |                                                                        [01;36m[K^[m[K
+[3.684s] gmake[2]: *** [CMakeFiles/robot_control_classed.dir/build.make:90: CMakeFiles/robot_control_classed.dir/src/robot_control_classed.cpp.o] Error 1
+[3.684s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/robot_control_classed.dir/all] Error 2
+[3.684s] gmake: *** [Makefile:146: all] Error 2
+[3.685s] Invoked command in '/home/user/ros2_ws/build/cpp_basics_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/rclrs_tests:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_client_service:/home/simulations/ros2_sims_ws/install/sensor_msgs_py:/home/simulations/ros2_sims_ws/install/examples_rclrs_minimal_pub_sub:/home/simulations/ros2_sims_ws/install/examples_rclrs_message_demo:/home/simulations/ros2_sims_ws/install/rclrs:/home/simulations/ros2_sims_ws/install/rosidl_runtime_rs:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/cpp_basics_project -- -j8 -l8
